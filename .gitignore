@@ -1,0 +1,26 @@
+# Dependencies and package-manager output
+/node_modules/
+/.npm/
+*.log
+
+# Framework, build, and test output
+/.next/
+/out/
+/build/
+/dist/
+/coverage/
+*.tsbuildinfo
+/next-env.d.ts
+
+# Local environment and credentials
+.env*
+!.env.example
+*.pem
+*.key
+
+# Hosting and local tooling
+/.vercel/
+/.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
