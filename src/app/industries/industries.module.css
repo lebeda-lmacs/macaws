@@ -1,0 +1,199 @@
+.page {
+  width: 100%;
+  overflow: clip;
+}
+
+/* Use the existing inner-page shell without changing shared component files. */
+:global(body):has(.page) > :global(.site-header.is-inner-page) {
+  position: absolute;
+  background: rgb(255 255 255 / 5%);
+}
+
+:global(body):has(.page) > :global(.site-header.is-inner-page.is-scrolled) {
+  position: fixed;
+  background: rgb(80 80 80 / 74%);
+}
+
+:global(body):has(.page) > :global(.site-footer) {
+  background-image:
+    url("/images/contact-footer-map.png"),
+    linear-gradient(to top, #612828 40%, #cf1f1f 100%);
+  background-position: top center;
+  background-size: 1323px 586px, auto;
+  background-repeat: no-repeat;
+}
+
+.hero {
+  padding: 169px 0 166px;
+  background: var(--red) url("/images/industries/banner.jpg") center / cover no-repeat;
+  background-blend-mode: multiply;
+  color: white;
+}
+
+.heroContent {
+  position: relative;
+  text-align: center;
+}
+
+.hero h1 {
+  color: white;
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 60px;
+}
+
+.heroContent > p {
+  padding-top: 24px;
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 30px;
+}
+
+.breadcrumb {
+  position: absolute;
+  left: 0;
+  bottom: -92px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 25px;
+}
+
+.breadcrumb ol {
+  display: flex;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.breadcrumb a {
+  transition: color .5s;
+}
+
+.breadcrumb a:hover {
+  color: var(--heading);
+}
+
+.industries {
+  position: relative;
+  isolation: isolate;
+  padding: 60px 0 90px;
+  background: white;
+}
+
+.industries::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("/images/industries/background.jpg") center / cover no-repeat;
+  opacity: .25;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.entrance {
+  height: 100%;
+}
+
+.grid .entrance:global(.is-revealed) {
+  animation-delay: var(--entrance-delay);
+  animation-duration: 1s;
+}
+
+.card {
+  height: 100%;
+  min-height: 290px;
+  padding: 84px 35px 52px;
+  text-align: center;
+  background: white;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  box-shadow: 0 8px 29px rgb(0 0 0 / 10%);
+  transition: border-color .5s, transform .5s;
+}
+
+.card:hover {
+  border-color: var(--red);
+  transform: translateY(-10px);
+}
+
+.icon {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  margin-inline: auto;
+}
+
+.icon::before {
+  content: "";
+  position: absolute;
+  top: -30px;
+  left: 0;
+  z-index: -1;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #ffebee;
+  transition: transform .5s linear .1s;
+}
+
+.card:hover .icon::before {
+  transform: scale(1.2);
+}
+
+.icon img {
+  width: 65px;
+  height: 65px;
+}
+
+.title {
+  min-height: 40px;
+  margin-top: 18px;
+  margin-bottom: 14px;
+  color: var(--red);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 40px;
+  overflow-wrap: anywhere;
+}
+
+.compactTitle {
+  line-height: 20px;
+}
+
+@media (max-width: 1199px) {
+  :global(body):has(.page) > :global(.site-header.is-inner-page.is-scrolled) {
+    position: absolute;
+    background: rgb(255 255 255 / 5%);
+  }
+}
+
+@media (max-width: 991px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .hero h1 {
+    font-size: 50px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,432 @@
+.page {
+  width: 100%;
+  overflow: clip;
+}
+
+/* Route-scoped presentation keeps the shared shell and other pages intact. */
+:global(body):has(.page) > :global(.site-header.is-inner-page) {
+  position: absolute;
+  background: rgb(255 255 255 / 5%);
+}
+
+:global(body):has(.page) > :global(.site-header.is-inner-page.is-scrolled) {
+  position: fixed;
+  background: rgb(80 80 80 / 74%);
+}
+
+:global(body):has(.page) > :global(.site-footer) {
+  background-image:
+    url("/images/contact-footer-map.png"),
+    linear-gradient(to top, #612828 40%, #cf1f1f 100%);
+  background-position: top center;
+  background-size: 1323px 586px, auto;
+  background-repeat: no-repeat;
+}
+
+.hero {
+  padding: 169px 0 166px;
+  background: var(--red) url("/placeholders/about/banner.svg") center / cover no-repeat;
+  background-blend-mode: multiply;
+  color: white;
+}
+
+.heroContent {
+  position: relative;
+  text-align: center;
+}
+
+.hero h1 {
+  color: white;
+  font-size: 60px;
+  line-height: 60px;
+  font-weight: 700;
+}
+
+.heroContent > p {
+  padding-top: 24px;
+  color: white;
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 600;
+}
+
+.breadcrumb {
+  position: absolute;
+  left: 0;
+  bottom: -92px;
+  font-size: 18px;
+  line-height: 25px;
+  font-weight: 600;
+}
+
+.breadcrumb ol {
+  display: flex;
+  gap: 6px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.breadcrumb a {
+  transition: color .5s;
+}
+
+.breadcrumb a:hover {
+  color: var(--heading);
+}
+
+.story {
+  background: white;
+}
+
+.storyGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  align-items: start;
+}
+
+.storyHeading {
+  margin-top: -6px;
+  margin-bottom: 29px;
+}
+
+.storyText {
+  text-align: justify;
+}
+
+.storyText p + p {
+  margin-top: 25px;
+}
+
+.storyImage {
+  margin-left: 55px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  box-shadow: 0 8px 29px rgb(0 0 0 / 10%);
+}
+
+.imageFrame {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--red);
+  border-radius: 5px 5px 0 0;
+}
+
+.storyImage .imageFrame {
+  border-radius: 10px;
+}
+
+.imageFrame::after {
+  content: "";
+  position: absolute;
+  inset: -100% 0 100%;
+  background: var(--red);
+  mix-blend-mode: multiply;
+  transition: inset .6s ease .1s;
+}
+
+.imageFrame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform .5s;
+}
+
+.storyImage:hover .imageFrame::after,
+.teamCard:hover .imageFrame::after {
+  inset: 0;
+}
+
+.storyImage:hover img,
+.teamCard:hover img {
+  transform: scale(1.05);
+}
+
+.principles {
+  position: relative;
+  isolation: isolate;
+  padding: 60px 0 111px;
+  background: var(--red);
+}
+
+.principles::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("/placeholders/about/principles.svg") center / cover no-repeat;
+  opacity: .4;
+}
+
+.principlesHeading {
+  margin-top: -6px;
+  margin-bottom: 57px;
+}
+
+.principlesHeading :global(.section-tagline),
+.principlesHeading h2 {
+  color: white;
+}
+
+.principlesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+
+.principleCard {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 215px;
+  padding: 26px 25px;
+  color: white;
+  background: #272a2d;
+  border-radius: 6px;
+  transition: transform .5s;
+}
+
+.principleCard::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--red);
+  border-radius: inherit;
+  transform: scaleX(0);
+  transition: transform .4s linear;
+}
+
+.principleCard:hover {
+  transform: translateY(-10px);
+}
+
+.principleCard:hover::before {
+  transform: scaleX(1);
+}
+
+.principleIcon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 55px;
+  height: 55px;
+  border-radius: 50%;
+  color: white;
+  background: var(--red);
+  transition: background .5s, color .5s;
+}
+
+.principleCard:hover .principleIcon {
+  color: var(--red);
+  background: white;
+}
+
+.principleCard h3 {
+  margin-bottom: 8px;
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 30px;
+}
+
+.founder {
+  padding: 120px 0 114px;
+  background: var(--pale);
+}
+
+.founderHeading {
+  margin-top: -6px;
+  margin-bottom: 42px;
+}
+
+.founderCarousel {
+  position: relative;
+}
+
+.founderSlide {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.founderPortrait {
+  flex: 0 0 262px;
+  width: 262px;
+  height: 280px;
+  padding: 20px;
+  border-radius: 5px;
+  background: white;
+  box-shadow: 0 8px 29px rgb(0 0 0 / 10%);
+}
+
+.founderPortrait img {
+  display: block;
+  width: 222px;
+  height: 240px;
+  border-radius: 5px;
+}
+
+.founderMessage {
+  flex: 1;
+  min-width: 0;
+}
+
+.quote {
+  color: var(--red);
+}
+
+.founderText {
+  margin-top: 15px;
+  margin-bottom: 23px;
+  color: var(--heading);
+  font-weight: 600;
+}
+
+.founderMessage h3 {
+  color: var(--red);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 34px;
+}
+
+.designation {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+.founderControls {
+  position: absolute;
+  top: -127px;
+  right: 0;
+  display: flex;
+  gap: 10px;
+}
+
+.founderControls button {
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  color: white;
+  background: var(--heading);
+  border-radius: 50%;
+}
+
+.team {
+  padding: 60px 0 90px;
+  background: white;
+}
+
+.teamHeading {
+  margin-top: -6px;
+  margin-bottom: 49px;
+}
+
+.teamDescription {
+  padding-top: 20px;
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  align-items: start;
+}
+
+.teamCard {
+  background: white;
+  box-shadow: 0 8px 29px rgb(0 0 0 / 10%);
+}
+
+.teamCardContent {
+  padding: 22px 30px 30px;
+}
+
+.firstRowContent {
+  min-height: 370px;
+}
+
+.teamCard h3 {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 34px;
+}
+
+.teamCard ul {
+  margin: 0 0 16px;
+  padding-left: 32px;
+  list-style: disc;
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .storyHeading h2 {
+    font-size: 39px;
+  }
+
+  .storyImage {
+    margin-left: 80px;
+  }
+
+  .principleCard {
+    padding-inline: 20px;
+  }
+}
+
+@media (max-width: 1199px) {
+  :global(body):has(.page) > :global(.site-header.is-inner-page.is-scrolled) {
+    position: absolute;
+    background: rgb(255 255 255 / 5%);
+  }
+}
+
+@media (max-width: 991px) {
+  .storyGrid,
+  .teamGrid,
+  .principlesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .storyImage {
+    margin-left: 0;
+    margin-top: 20px;
+  }
+
+  .principlesGrid {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero h1 {
+    font-size: 50px;
+    line-height: 60px;
+  }
+
+  .principleCard {
+    padding-inline: 18px;
+  }
+
+  .founderSlide {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+  }
+
+  .founderPortrait {
+    flex-basis: auto;
+  }
+
+  .founderControls {
+    top: -80px;
+  }
+
+  .teamDescription br {
+    display: none;
+  }
+}

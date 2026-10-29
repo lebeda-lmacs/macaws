@@ -1,0 +1,141 @@
+.page {
+  width: 100%;
+}
+
+/* Apply the reference's overlay header only while this route is present.
+   The shared header component and homepage styles stay unchanged. */
+:global(body):has(.page) > :global(.site-header.is-inner-page) {
+  position: absolute;
+  background: rgb(255 255 255 / 5%);
+}
+
+:global(body):has(.page) > :global(.site-header.is-inner-page.is-scrolled) {
+  position: fixed;
+  background: rgb(80 80 80 / 74%);
+}
+
+:global(body):has(.page) > :global(.site-footer) {
+  background-image:
+    url("/images/contact-footer-map.png"),
+    linear-gradient(to top, #612828 40%, #cf1f1f 100%);
+  background-position: top center;
+  background-size: 1323px 586px, auto;
+  background-repeat: no-repeat;
+}
+
+.page :global(.contact-form-panel .button) {
+  border: 2px solid var(--heading);
+}
+
+.page :global(.contact-form-panel input)::placeholder,
+.page :global(.contact-form-panel textarea)::placeholder {
+  color: var(--text);
+  opacity: 1;
+}
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  padding: 169px 0 166px;
+  background: var(--red);
+  color: white;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("/images/contact-banner.jpg") center / cover no-repeat;
+  mix-blend-mode: multiply;
+}
+
+.heroContent {
+  position: relative;
+  text-align: center;
+}
+
+.hero h1 {
+  color: white;
+  font-size: 60px;
+  line-height: 60px;
+  font-weight: 700;
+}
+
+.heroContent > p {
+  padding-top: 24px;
+  color: white;
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 600;
+}
+
+.breadcrumb {
+  position: absolute;
+  left: 0;
+  bottom: -92px;
+  color: white;
+  font-size: 18px;
+  line-height: 25px;
+  font-weight: 600;
+}
+
+.breadcrumb ol {
+  display: flex;
+  gap: 6px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.breadcrumb a {
+  transition: color .5s;
+}
+
+.breadcrumb a:hover {
+  color: var(--heading);
+}
+
+.feedback {
+  margin-top: 15px;
+  padding: 10px;
+  border: 1px solid;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.feedback a {
+  text-decoration: underline;
+}
+
+.error {
+  border-color: #a61010;
+  background: var(--red);
+  color: white;
+}
+
+.ready {
+  border-color: #9edd96;
+  background: #aee3a7;
+  color: #22471d;
+}
+
+@media (min-width: 992px) {
+  .page :global(.contact-information) {
+    margin-top: -6px;
+  }
+}
+
+@media (max-width: 1199px) {
+  :global(body):has(.page) > :global(.site-header.is-inner-page.is-scrolled) {
+    position: absolute;
+    background: rgb(255 255 255 / 5%);
+  }
+}
+
+@media (max-width: 767px) {
+  .hero h1 {
+    font-size: 50px;
+    line-height: 60px;
+  }
+}
