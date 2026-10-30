@@ -34,7 +34,9 @@ export function ContactForm() {
   return (
     <>
       <h2 id="message-form-title">Leave a message</h2>
+      {/* The dialog method prevents native network submission, even without JavaScript. */}
       <form
+        method="dialog"
         aria-labelledby="message-form-title"
         onSubmit={handleSubmit}
         onInvalid={() => setFeedback("error")}
@@ -69,6 +71,13 @@ export function ContactForm() {
           <textarea name="message" placeholder="We’re Just a Message Away." required />
         </label>
         <button name="SendDetails" type="submit" className="button">Send Message</button>
+        <noscript>
+          <p className={styles.feedback}>
+            Messages are not sent from this form. Please contact us by{" "}
+            <a href="mailto:sales@macawasinfotech.com">email</a> or{" "}
+            <a href="tel:+919830060984">phone</a>.
+          </p>
+        </noscript>
         {feedback === "error" && (
           <p className={`${styles.feedback} ${styles.error}`} role="alert">
             Please review the highlighted field and complete all required details.

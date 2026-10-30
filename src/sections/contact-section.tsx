@@ -10,7 +10,8 @@ export function ContactSection() {
     <div className="site-container contact-grid">
       <Reveal className="contact-form-panel" direction="left">
         <h2>Leave a message</h2>
-        <form onSubmit={(event) => { event.preventDefault(); setSubmitted(true); }} onChange={() => setSubmitted(false)}>
+        {/* The dialog method prevents native network submission, even without JavaScript. */}
+        <form method="dialog" onSubmit={(event) => { event.preventDefault(); setSubmitted(true); }} onChange={() => setSubmitted(false)}>
           <div className="contact-fields">
             <label><span className="sr-only">Name</span><input name="name" placeholder="Name" autoComplete="name" required /></label>
             <label><span className="sr-only">Email</span><input type="email" name="email_id" placeholder="Email" autoComplete="email" required /></label>
@@ -19,6 +20,7 @@ export function ContactSection() {
           </div>
           <label><span className="sr-only">Comment</span><textarea name="message" placeholder="Comment" required /></label>
           <button type="submit" className="button">Send Message</button>
+          <noscript><p className="form-status">Messages are not sent from this form. Please contact us by phone or email.</p></noscript>
           {submitted && <p className="form-status" role="status">Message not sent. Please contact us by phone or email.</p>}
         </form>
       </Reveal>
