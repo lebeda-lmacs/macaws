@@ -79,22 +79,6 @@
 .partnerButton img { display: block; width: 125px; height: 50px; padding: 5px; border: 1px solid currentColor; border-radius: 9px; object-fit: contain; }
 .careerIntro { text-align: justify; padding-bottom: 20px; }
 .careerHeading { margin-top: -6px; margin-bottom: 25px; }
-.formPanel { padding: 15px 40px 20px; background: var(--pale); }
-.formPanel h2 { font-size: 30px; line-height: 40px; font-weight: 600; margin-bottom: 17px; }
-.formGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 30px; }
-.formField { display: block; min-width: 0; }
-.fullWidth { grid-column: 1 / -1; }
-.formPanel input, .formPanel textarea { display: block; width: 100%; border: 0; border-radius: 9px; background: white; color: var(--text); font-size: 16px; }
-.formPanel input { height: 46px; padding: 0 20px; }
-.formPanel input[type="file"] { padding-top: 6px; font-size: 14px; }
-.formPanel input::file-selector-button { margin-right: 8px; border: 1px solid #aaa; border-radius: 2px; background: #eee; padding: 3px 6px; }
-.formPanel textarea { height: 120px; resize: vertical; padding: 15px 30px; }
-.formPanel input::placeholder, .formPanel textarea::placeholder { color: var(--text); opacity: 1; }
-.formPanel :global(.button) { padding-inline: 47px; margin-top: 12px; border: 2px solid var(--heading); }
-.fieldHelp { display: block; font-size: 12px; line-height: 18px; }
-.fieldError { color: #b01717; font-size: 13px; line-height: 20px; }
-.feedback { padding: 10px; margin-top: 12px; border: 1px solid #9edd96; background: #aee3a7; color: #22471d; }
-.feedbackError { background: var(--red); border-color: #a61010; color: white; }
 .jobList { list-style: none; padding: 0; margin: 0; }
 .jobCard { display: flex; justify-content: space-between; gap: 15px; align-items: center; margin-bottom: 20px; padding: 14px 25px; border: 1px solid #fdabab; border-radius: 3px; color: var(--heading); font-size: 18px; font-weight: 700; line-height: 28px; }
 a.jobCard:hover { color: white; background: var(--red); }
@@ -119,7 +103,6 @@ a.jobCard:hover { color: white; background: var(--red); }
 @media (max-width: 1199px) {
   :global(body):has(.page) > :global(.site-header.is-inner-page.is-scrolled) { position: absolute; background: rgb(255 255 255 / 5%); }
   .partnerGrid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .formGrid { grid-template-columns: 1fr; }
 }
 @media (max-width: 991px) {
   .twoColumns, .serviceColumns { grid-template-columns: 1fr; }
@@ -131,7 +114,6 @@ a.jobCard:hover { color: white; background: var(--red); }
   .hero h1 { font-size: 50px; }
   .galleryGrid, .portfolioGrid, .networkColumns { grid-template-columns: 1fr; }
   .partnerGrid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .formPanel { padding-inline: 20px; }
   .contentDialog { width: calc(100% - 30px); margin-top: 70px; }
   .lightbox { padding-inline: 10px; }
   .fullImage img { max-width: 85vw; }

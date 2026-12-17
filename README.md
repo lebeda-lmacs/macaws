@@ -73,8 +73,8 @@ backend services, database, authentication, or UI library dependencies.
   on scroll. Reduced-motion preferences are respected.
 - The desktop header becomes sticky after 130px. Below 1200px it uses the original
   mobile drawer pattern. The mobile drawer supports Escape and restores focus.
-- Contact and subscription forms perform browser validation only. They do not
-  send, store, or subscribe anything; their feedback states that clearly.
+- The website is informational only. Contact details remain available as phone
+  and email links; there are no contact, subscription, or application forms.
 
 Original filenames and organization are preserved under `public/assets/` and
 `public/videos/`. Common paths are in `src/lib/site-content.ts`; homepage solution
@@ -103,7 +103,7 @@ been invented. The original `sales@macawasinfotech.com` spelling is preserved.
 
 ## Contact page
 
-`src/app/contact/` contains the Contact Us route, its frontend-only form, and scoped
+`src/app/contact/` contains the Contact Us route, contact details, and scoped
 styles. It uses the existing root layout for the shared header, footer, cursor,
 and floating controls. The original banner is `public/images/contact-banner.jpg`;
 the footer map is `public/images/contact-footer-map.png`. Contact-only styles add
@@ -111,11 +111,8 @@ the reference's map background without changing the homepage's shared footer.
 The available source file is `contact.php`; no `contact(1).php` was present in the
 supplied legacy directory. Its content matches the requested page wording.
 
-The form validates required fields, email format, blank-only text, and phone
-numbers. Valid details receive a local confirmation that the message has **not**
-been sent; the draft remains in the form. No submission request, database write,
-email delivery, or query-string success flag is used. Both legacy action files
-depend on the old database's `SendDetails` method, which is not integrated here.
+The homepage and Contact page preserve the existing address, phone numbers,
+email address, and opening hours without any visitor data-entry controls.
 
 ## About page
 
@@ -162,7 +159,6 @@ empty because no job records were supplied. Add verified records there with the
 original title, date, description, application URL, and image path. Career sorts
 by descending identifier, and `/job-details/[id]` reads the same records.
 
-The Career form validates all six fields, the original 10-digit phone format,
-and PDF resumes up to 5,000,000 bytes, including a PDF file signature check.
-Success means local validation only; the message explicitly says nothing was
-sent or uploaded. No values enter URLs or persistent storage.
+Career preserves the original introduction and vacancy empty state. There is no
+application form or resume upload. See [the form removal report](docs/form-removal-report.md)
+for the full inventory and verification results.

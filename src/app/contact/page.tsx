@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Icon } from "@/components/icon";
 import { Reveal } from "@/components/reveal";
-import { ContactForm } from "./contact-form";
 import styles from "./contact.module.css";
 
 export const metadata: Metadata = {
@@ -29,16 +28,15 @@ export default function ContactPage() {
       </section>
 
       <section className="contact-section section-spacing" id="contact" aria-labelledby="contact-information-title">
-        <div className="site-container contact-grid">
-          <Reveal className="contact-form-panel" direction="left">
-            <ContactForm />
-          </Reveal>
+        <div className="site-container">
           <Reveal className="contact-information" direction="right">
-            <p className="section-tagline">GET IN TOUCH</p>
-            <h2 className="section-title" id="contact-information-title">
-              Transform your IT infrastructure with industry-leading solutions
-            </h2>
-            <p>Connect with us for premier IT solutions and services that set the standard in the industry. Our expert team offers advanced technology and dedicated support for optimal performance and security.</p>
+            <div>
+              <p className="section-tagline">GET IN TOUCH</p>
+              <h2 className="section-title" id="contact-information-title">
+                Transform your IT infrastructure with industry-leading solutions
+              </h2>
+              <p>Connect with us for premier IT solutions and services that set the standard in the industry. Our expert team offers advanced technology and dedicated support for optimal performance and security.</p>
+            </div>
             <ul className="contact-details">
               <li>
                 <Icon name="location" />

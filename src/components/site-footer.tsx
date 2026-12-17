@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { serviceOfferings } from "@/lib/site-content";
 import { SocialLinks } from "./social-links";
-import { SubscriptionForm } from "./subscription-form";
 
 export function SiteFooter() {
   return <footer className="site-footer">
@@ -19,7 +18,6 @@ export function SiteFooter() {
         <li><Link href="/media">Media</Link></li>
       </ul></div>
       <div><h2>Our Services</h2><ul className="footer-links">{serviceOfferings.map((service) => <li key={service}><Link href="/services">{service}</Link></li>)}</ul></div>
-      <div><h2>Subscribe</h2><SubscriptionForm /></div>
     </div>
     <div className="site-container"><div className="footer-bottom">
       <p>Developed and Managed By <a href="https://www.lebeda.co/" target="_blank" rel="noopener noreferrer">LMACS</a></p>

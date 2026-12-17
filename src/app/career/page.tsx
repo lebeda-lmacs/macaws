@@ -4,7 +4,6 @@ import { FaPlus } from "react-icons/fa";
 import { PageShell, careerDescription } from "@/components/remaining/page-shell";
 import { Reveal } from "@/components/reveal";
 import { getJobs } from "@/lib/remaining/jobs";
-import { CareerForm } from "./career-form";
 import styles from "@/components/remaining/pages.module.css";
 
 export const metadata: Metadata = { title: "Macaws Infotech || Career" };
@@ -16,7 +15,6 @@ export default function CareerPage() {
       <Reveal direction="left">
         <div className={styles.careerHeading}><h2 className="section-tagline">Secure a Job, We’ve Got Openings!</h2></div>
         <p className={styles.careerIntro}>At Macaws Infotech, professionals in cybersecurity and networking find an unmatched environment for growth and innovation. Aspiring and experienced tech enthusiasts work on impactful projects, benefiting from mentorship and a culture of continuous learning. Join a company where your expertise thrives and your passion for security and networking shines. Make a real difference in a rapidly evolving industry.</p>
-        <CareerForm />
       </Reveal>
       <Reveal direction="right">
         <div className={styles.careerHeading}><h2 className="section-tagline">LATEST LOB OPENINGS</h2></div>

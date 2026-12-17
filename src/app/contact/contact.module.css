@@ -14,16 +14,6 @@
   background: rgb(80 80 80 / 74%);
 }
 
-.page :global(.contact-form-panel .button) {
-  border: 2px solid var(--heading);
-}
-
-.page :global(.contact-form-panel input)::placeholder,
-.page :global(.contact-form-panel textarea)::placeholder {
-  color: var(--text);
-  opacity: 1;
-}
-
 .hero {
   position: relative;
   isolation: isolate;
@@ -85,30 +75,6 @@
 
 .breadcrumb a:hover {
   color: var(--heading);
-}
-
-.feedback {
-  margin-top: 15px;
-  padding: 10px;
-  border: 1px solid;
-  font-size: 14px;
-  line-height: 22px;
-}
-
-.feedback a {
-  text-decoration: underline;
-}
-
-.error {
-  border-color: #a61010;
-  background: var(--red);
-  color: white;
-}
-
-.ready {
-  border-color: #9edd96;
-  background: #aee3a7;
-  color: #22471d;
 }
 
 @media (min-width: 992px) {
