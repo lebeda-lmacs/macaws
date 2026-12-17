@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Network Security",
+    "description": "Protects internal networks from unauthorized access, malware, and data breaches.",
+    "background": "assets/images/services/endpoint-security.png",
+    "icon": "assets/images/icon/network-security.png"
+  },
+  {
+    "title": "Endpoint Security",
+    "description": "Protects devices like laptops, smartphones, and IoT gadgets from malware, ransomware, and unauthorized access.",
+    "background": "assets/images/services/network-security.png",
+    "icon": "assets/images/icon/endpoint-security.png"
+  },
+  {
+    "title": "Cloud Security",
+    "description": "Safeguards cloud-based infrastructure, platforms, apps.",
+    "background": "assets/images/services/server-security.png",
+    "icon": "assets/images/icon/server-security.png"
+  },
+  {
+    "title": "Identity and Access Management",
+    "description": "Manages user identities and regulates access to systems through authentication methods.",
+    "background": "assets/images/services/email-security.png",
+    "icon": "assets/images/icon/email-security.png"
+  },
+  {
+    "title": "Mobile Device Management",
+    "description": "Mobile Device Management (MDM) solutions are crucial for managing and securing mobile devices in enterprises.",
+    "background": "assets/images/services/web-security.png",
+    "icon": "assets/images/icon/web-security.png"
+  },
+  {
+    "title": "DC-DR",
+    "description": "Data Center and Data Recovery solutions are essential for IT infrastructure continuity.",
+    "background": "assets/images/services/ngfw.png",
+    "icon": "assets/images/icon/ngfw.png"
+  },
+  {
+    "title": "Internet of Things (IoT)",
+    "description": "Protects IoT devices and their networks from cyber threats by using authentication, encryption, and regular firmware updates to mitigate risks.",
+    "background": "assets/images/services/mobile-security.png",
+    "icon": "assets/images/icon/mobile-security.png"
+  },
+  {
+    "title": "Vulnerability Management",
+    "description": "Identifies and tests weaknesses through simulated attacks to patch and mitigate risks.",
+    "background": "assets/images/services/dataloss-prevention.png",
+    "icon": "assets/images/icon/dataloss-prevention.png"
+  },
+  {
+    "title": "Brower Security",
+    "description": "Protects against evolving cyber threats, ensuring that malicious content and attacks do not compromise your organization's sensitive data and systems.",
+    "background": "assets/images/services/robotic-process-automation.png",
+    "icon": "assets/images/icon/robotic-process-automation.png"
+  },
+  {
+    "title": "SASE",
+    "description": "Unifies security and networking, ensuring secure, efficient access to apps and data from any location.",
+    "background": "assets/images/services/mobile-security.png",
+    "icon": "assets/images/icon/mobile-security.png"
+  },
+  {
+    "title": "SIEM/SOAR/UEBA",
+    "description": "Enhances threat detection, automate responses, and analyze user behavior, ensuring comprehensive security and swift incident management.",
+    "background": "assets/images/services/dataloss-prevention.png",
+    "icon": "assets/images/icon/dataloss-prevention.png"
+  },
+  {
+    "title": "AI/ML Security",
+    "description": "Enables proactive threat detection and automated defenses, making IT infrastructures smarter and more resilient against evolving and evasive threats.",
+    "background": "assets/images/services/robotic-process-automation.png",
+    "icon": "assets/images/icon/robotic-process-automation.png"
+  }
+]

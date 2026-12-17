@@ -14,15 +14,6 @@
   background: rgb(80 80 80 / 74%);
 }
 
-:global(body):has(.page) > :global(.site-footer) {
-  background-image:
-    url("/images/contact-footer-map.png"),
-    linear-gradient(to top, #612828 40%, #cf1f1f 100%);
-  background-position: top center;
-  background-size: 1323px 586px, auto;
-  background-repeat: no-repeat;
-}
-
 .page :global(.contact-form-panel .button) {
   border: 2px solid var(--heading);
 }
@@ -46,7 +37,7 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: url("/images/contact-banner.jpg") center / cover no-repeat;
+  background: url("/assets/images/backgrounds/contact-banner.jpg") center / cover no-repeat;
   mix-blend-mode: multiply;
 }
 

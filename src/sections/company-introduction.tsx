@@ -13,7 +13,7 @@ export function CompanyIntroduction() {
         <h3>VISION</h3>
         <p>The company’s vision is to deliver premium quality services to the punitive clients and their complete satisfaction in accomplishing their goals.</p>
       </Reveal>
-      <Reveal className="company-video" direction="right"><video src={assets.video} poster={assets.videoPoster} controls playsInline preload="metadata" aria-label="Macaws Infotech corporate video placeholder" /></Reveal>
+      <Reveal className="company-video" direction="right"><video src={assets.video} poster={assets.videoPoster} controls playsInline preload="metadata" aria-label="Macaws Infotech corporate video" /></Reveal>
     </div>
     <Statistics />
   </section>;

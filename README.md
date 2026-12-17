@@ -1,8 +1,8 @@
 # Macaws Infotech website
 
 Next.js App Router website with TypeScript, Tailwind CSS, and ESLint. The homepage
-recreates the supplied legacy PHP homepage and video reference, using replaceable
-media placeholders. Header, footer, and floating controls are shared through the
+recreates the supplied legacy PHP homepage and video reference, using verified
+original media assets. Header, footer, and floating controls are shared through the
 root layout.
 
 ## Prerequisites
@@ -76,28 +76,27 @@ backend services, database, authentication, or UI library dependencies.
 - Contact and subscription forms perform browser validation only. They do not
   send, store, or subscribe anything; their feedback states that clearly.
 
-Replace the image SVGs in `public/placeholders/`, including the individual
-`solutions/` and `partners/` files. Common asset paths are in
-`src/lib/site-content.ts`; solution background paths are in
-`src/lib/home-content.ts`. Change the path/extension when
-replacing an SVG with another image format, and update the matching descriptive
-alt text. The neutral video is `public/videos/placeholder.webm`.
+Original filenames and organization are preserved under `public/assets/` and
+`public/videos/`. Common paths are in `src/lib/site-content.ts`; homepage solution
+backgrounds and icons are in `src/lib/home-content.ts`. The hero uses
+`videos/Macaw1.mp4`, and the company section uses `assets/videos/corporate-video.mp4`.
+The complete mapping, source evidence, unresolved source limitations, and checks
+are in [the asset replacement report](docs/asset-replacement-report.md).
 
-Social, interface, and solution icons use `react-icons`. Shared icon choices are
-in `src/components/icon.tsx`; the solution icon mapping is in
-`src/sections/solutions.tsx`. The PNG favicon in `public/icons/favicon.png` is
-rendered from the same React Icons shield. The remaining SVG files are image or
-brand-logo placeholders, not interface icons. React Icons renders its own SVG
-elements; there is no handwritten SVG icon markup in the application source.
+Social, solution, guiding-principle, WhatsApp, and favicon assets now use the
+original PNGs. Interface controls continue to use `react-icons` through
+`src/components/icon.tsx`. Old synthetic placeholders and previous asset aliases
+are retained; no route currently loads those image placeholders.
 
 The original Nunito Sans and Saira fonts are bundled in `public/fonts/`, with their
 OFL licenses. The supplied legacy corporate profile is available at
 `public/downloads/corporate-profile.pdf`.
 
-The homepage, `/contact`, `/about`, and `/industries` are implemented. Known PHP
-page links map to `/career`, `/media`, and `/services`; these routes remain
-to be developed and currently show the shared 404 page. Technology Solutions and
-Services links that were `#` in the reference now point to the homepage sections.
+The homepage, `/contact`, `/about`, and `/industries` are implemented, together
+with `/solutions`, `/network-security`, `/services`, `/media`,
+`/technology-partners`, `/career`, and `/job-details/[id]`. Technology Solutions
+and Services navigation now open their full pages. Resources retains Corporate
+Profile and Media, and adds Technology Partners. All header links are enabled.
 The original legal links also had no destinations: `/privacy-policy` and
 `/terms-of-service` are reserved for the future legal pages. No legal copy has
 been invented. The original `sales@macawasinfotech.com` spelling is preserved.
@@ -125,11 +124,9 @@ styles. It reuses the shared layout, React Icons, and scroll entrance animations
 The original section order is hero, story, guiding principles, founder’s note,
 and the four team cards. All 20 team bullet points are retained.
 
-Replace the image files in `public/placeholders/about/` with the final assets,
-updating paths/extensions in the page, content data, or CSS as needed. Placeholder
-dimensions match the original banner, story, founder, and team image proportions.
-Principle symbols are React Icons, not external icon assets. The existing footer
-map asset is reused through About-only styles.
+The original banner, principle background and icon variants, story, founder, and
+team images are served under `public/assets/images/`. Existing layout dimensions
+and responsive rules are retained.
 
 The reference contains one founder message. Its carousel has no autoplay and its
 navigation is disabled and hidden, matching the source's single-item Owl carousel
@@ -147,3 +144,25 @@ The grid follows the original breakpoints: four columns from 992px, three from
 the red hover border, upward lift, and expanding pink icon circle. Empty legacy
 card links have no destination, so the cards are informational rather than links.
 The existing shared header, footer, floating controls, and fonts are reused.
+
+## Remaining public pages
+
+The implementation follows the original PHP section order, wording, responsive
+breakpoints, and interactions. See [the implementation report](docs/remaining-pages.md)
+for the route mapping, source limitations, file inventory, and verification.
+
+All 64 original references in `src/lib/remaining/assets.json` now exist at their
+intended `public/assets/images/` paths with matching dimensions and source hashes.
+`pageAsset()` resolves them directly; the previous fallback files are retained.
+The original Media gallery JPGs contain gray size labels, so those exact originals
+remain visible pending verified photographs. No stock or invented images are used.
+
+The local vacancy source is `src/lib/remaining/jobs.ts`. It is intentionally
+empty because no job records were supplied. Add verified records there with the
+original title, date, description, application URL, and image path. Career sorts
+by descending identifier, and `/job-details/[id]` reads the same records.
+
+The Career form validates all six fields, the original 10-digit phone format,
+and PDF resumes up to 5,000,000 bytes, including a PDF file signature check.
+Success means local validation only; the message explicitly says nothing was
+sent or uploaded. No values enter URLs or persistent storage.

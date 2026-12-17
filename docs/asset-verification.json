@@ -1,0 +1,3291 @@
+{
+  "base": "http://localhost:3000",
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Edg/158.0.4370.45",
+    "revision": "@b68f961247905cbca598f78f879145c09aacc1cf",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "jsVersion": "15.8.13.4"
+  },
+  "widths": [
+    320,
+    390,
+    768,
+    1024,
+    1440
+  ],
+  "results": [
+    {
+      "title": "Macaws Infotech || Homepage",
+      "imageCount": 97,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/videos/slider1.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/videos/slider2.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/network-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/endpoint-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/server-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [
+        {
+          "src": "http://localhost:3000/videos/Macaw1.mp4",
+          "readyState": 4,
+          "width": 900,
+          "height": 500,
+          "error": null
+        },
+        {
+          "src": "http://localhost:3000/assets/videos/corporate-video.mp4",
+          "readyState": 4,
+          "width": 1280,
+          "height": 720,
+          "error": null
+        }
+      ],
+      "overflow": false,
+      "viewport": 320,
+      "documentWidth": 305,
+      "route": "/",
+      "width": 320,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Homepage",
+      "imageCount": 97,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/videos/slider1.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/videos/slider2.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/network-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/endpoint-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/server-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [
+        {
+          "src": "http://localhost:3000/videos/Macaw1.mp4",
+          "readyState": 4,
+          "width": 900,
+          "height": 500,
+          "error": null
+        },
+        {
+          "src": "http://localhost:3000/assets/videos/corporate-video.mp4",
+          "readyState": 4,
+          "width": 1280,
+          "height": 720,
+          "error": null
+        }
+      ],
+      "overflow": false,
+      "viewport": 390,
+      "documentWidth": 375,
+      "route": "/",
+      "width": 390,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Homepage",
+      "imageCount": 97,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/videos/slider1.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/videos/slider2.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/network-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/endpoint-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/server-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [
+        {
+          "src": "http://localhost:3000/videos/Macaw1.mp4",
+          "readyState": 4,
+          "width": 900,
+          "height": 500,
+          "error": null
+        },
+        {
+          "src": "http://localhost:3000/assets/videos/corporate-video.mp4",
+          "readyState": 4,
+          "width": 1280,
+          "height": 720,
+          "error": null
+        }
+      ],
+      "overflow": false,
+      "viewport": 768,
+      "documentWidth": 753,
+      "route": "/",
+      "width": 768,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Homepage",
+      "imageCount": 97,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/videos/slider1.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/videos/slider2.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/network-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/endpoint-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/server-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [
+        {
+          "src": "http://localhost:3000/videos/Macaw1.mp4",
+          "readyState": 4,
+          "width": 900,
+          "height": 500,
+          "error": null
+        },
+        {
+          "src": "http://localhost:3000/assets/videos/corporate-video.mp4",
+          "readyState": 4,
+          "width": 1280,
+          "height": 720,
+          "error": null
+        }
+      ],
+      "overflow": false,
+      "viewport": 1024,
+      "documentWidth": 1009,
+      "route": "/",
+      "width": 1024,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Homepage",
+      "imageCount": 97,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/videos/slider1.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/videos/slider2.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/network-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/endpoint-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/server-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [
+        {
+          "src": "http://localhost:3000/videos/Macaw1.mp4",
+          "readyState": 4,
+          "width": 900,
+          "height": 500,
+          "error": null
+        },
+        {
+          "src": "http://localhost:3000/assets/videos/corporate-video.mp4",
+          "readyState": 4,
+          "width": 1280,
+          "height": 720,
+          "error": null
+        }
+      ],
+      "overflow": false,
+      "viewport": 1440,
+      "documentWidth": 1425,
+      "route": "/",
+      "width": 1440,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || About",
+      "imageCount": 33,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/about-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/about-background.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 320,
+      "documentWidth": 305,
+      "route": "/about",
+      "width": 320,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || About",
+      "imageCount": 33,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/about-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/about-background.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 390,
+      "documentWidth": 375,
+      "route": "/about",
+      "width": 390,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || About",
+      "imageCount": 33,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/about-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/about-background.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 768,
+      "documentWidth": 753,
+      "route": "/about",
+      "width": 768,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || About",
+      "imageCount": 33,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/about-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/about-background.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 1024,
+      "documentWidth": 1009,
+      "route": "/about",
+      "width": 1024,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || About",
+      "imageCount": 33,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/about-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/about-background.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 1440,
+      "documentWidth": 1425,
+      "route": "/about",
+      "width": 1440,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Industries",
+      "imageCount": 37,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/industry-new-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 320,
+      "documentWidth": 305,
+      "route": "/industries",
+      "width": 320,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Industries",
+      "imageCount": 37,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/industry-new-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 390,
+      "documentWidth": 375,
+      "route": "/industries",
+      "width": 390,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Industries",
+      "imageCount": 37,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/industry-new-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 768,
+      "documentWidth": 753,
+      "route": "/industries",
+      "width": 768,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Industries",
+      "imageCount": 37,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/industry-new-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 1024,
+      "documentWidth": 1009,
+      "route": "/industries",
+      "width": 1024,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Industries",
+      "imageCount": 37,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/industry-new-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 1440,
+      "documentWidth": 1425,
+      "route": "/industries",
+      "width": 1440,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Solutions",
+      "imageCount": 33,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/page-header-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/endpoint-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/network-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/server-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/email-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/web-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/ngfw.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/mobile-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/dataloss-prevention.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/robotic-process-automation.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 320,
+      "documentWidth": 305,
+      "route": "/solutions",
+      "width": 320,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Solutions",
+      "imageCount": 33,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/page-header-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/endpoint-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/network-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/server-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/email-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/web-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/ngfw.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/mobile-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/dataloss-prevention.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/robotic-process-automation.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 390,
+      "documentWidth": 375,
+      "route": "/solutions",
+      "width": 390,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Solutions",
+      "imageCount": 33,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/page-header-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/endpoint-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/network-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/server-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/email-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/web-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/ngfw.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/mobile-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/dataloss-prevention.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/robotic-process-automation.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 768,
+      "documentWidth": 753,
+      "route": "/solutions",
+      "width": 768,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Solutions",
+      "imageCount": 33,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/page-header-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/endpoint-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/network-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/server-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/email-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/web-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/ngfw.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/mobile-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/dataloss-prevention.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/robotic-process-automation.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 1024,
+      "documentWidth": 1009,
+      "route": "/solutions",
+      "width": 1024,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Solutions",
+      "imageCount": 33,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/page-header-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/endpoint-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/network-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/server-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/email-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/web-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/ngfw.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/mobile-security.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/dataloss-prevention.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/services/robotic-process-automation.png",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 1440,
+      "documentWidth": 1425,
+      "route": "/solutions",
+      "width": 1440,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Solutions || Network Security",
+      "imageCount": 33,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/page-header-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 320,
+      "documentWidth": 305,
+      "route": "/network-security",
+      "width": 320,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Solutions || Network Security",
+      "imageCount": 33,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/page-header-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 390,
+      "documentWidth": 375,
+      "route": "/network-security",
+      "width": 390,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Solutions || Network Security",
+      "imageCount": 33,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/page-header-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 768,
+      "documentWidth": 753,
+      "route": "/network-security",
+      "width": 768,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Solutions || Network Security",
+      "imageCount": 33,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/page-header-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 1024,
+      "documentWidth": 1009,
+      "route": "/network-security",
+      "width": 1024,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Solutions || Network Security",
+      "imageCount": 33,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/page-header-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 1440,
+      "documentWidth": 1425,
+      "route": "/network-security",
+      "width": 1440,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Services",
+      "imageCount": 22,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/page-header-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 320,
+      "documentWidth": 305,
+      "route": "/services",
+      "width": 320,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Services",
+      "imageCount": 22,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/page-header-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 390,
+      "documentWidth": 375,
+      "route": "/services",
+      "width": 390,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Services",
+      "imageCount": 22,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/page-header-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 768,
+      "documentWidth": 753,
+      "route": "/services",
+      "width": 768,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Services",
+      "imageCount": 22,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/page-header-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 1024,
+      "documentWidth": 1009,
+      "route": "/services",
+      "width": 1024,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Services",
+      "imageCount": 22,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/page-header-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 1440,
+      "documentWidth": 1425,
+      "route": "/services",
+      "width": 1440,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Media",
+      "imageCount": 30,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/media-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 320,
+      "documentWidth": 305,
+      "route": "/media",
+      "width": 320,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Media",
+      "imageCount": 30,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/media-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 390,
+      "documentWidth": 375,
+      "route": "/media",
+      "width": 390,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Media",
+      "imageCount": 30,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/media-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 768,
+      "documentWidth": 753,
+      "route": "/media",
+      "width": 768,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Media",
+      "imageCount": 30,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/media-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 1024,
+      "documentWidth": 1009,
+      "route": "/media",
+      "width": 1024,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Media",
+      "imageCount": 30,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/media-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 1440,
+      "documentWidth": 1425,
+      "route": "/media",
+      "width": 1440,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Technology Partners",
+      "imageCount": 56,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/industry-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 320,
+      "documentWidth": 305,
+      "route": "/technology-partners",
+      "width": 320,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Technology Partners",
+      "imageCount": 56,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/industry-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 390,
+      "documentWidth": 375,
+      "route": "/technology-partners",
+      "width": 390,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Technology Partners",
+      "imageCount": 56,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/industry-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 768,
+      "documentWidth": 753,
+      "route": "/technology-partners",
+      "width": 768,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Technology Partners",
+      "imageCount": 56,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/industry-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 1024,
+      "documentWidth": 1009,
+      "route": "/technology-partners",
+      "width": 1024,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Technology Partners",
+      "imageCount": 56,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/industry-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 1440,
+      "documentWidth": 1425,
+      "route": "/technology-partners",
+      "width": 1440,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Career",
+      "imageCount": 21,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/career-new-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 320,
+      "documentWidth": 305,
+      "route": "/career",
+      "width": 320,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Career",
+      "imageCount": 21,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/career-new-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 390,
+      "documentWidth": 375,
+      "route": "/career",
+      "width": 390,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Career",
+      "imageCount": 21,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/career-new-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 768,
+      "documentWidth": 753,
+      "route": "/career",
+      "width": 768,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Career",
+      "imageCount": 21,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/career-new-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 1024,
+      "documentWidth": 1009,
+      "route": "/career",
+      "width": 1024,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Career",
+      "imageCount": 21,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/career-new-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 1440,
+      "documentWidth": 1425,
+      "route": "/career",
+      "width": 1440,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Contact Page",
+      "imageCount": 21,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/contact-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 320,
+      "documentWidth": 305,
+      "route": "/contact",
+      "width": 320,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Contact Page",
+      "imageCount": 21,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/contact-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 390,
+      "documentWidth": 375,
+      "route": "/contact",
+      "width": 390,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Contact Page",
+      "imageCount": 21,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/contact-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 768,
+      "documentWidth": 753,
+      "route": "/contact",
+      "width": 768,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Contact Page",
+      "imageCount": 21,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/contact-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 1024,
+      "documentWidth": 1009,
+      "route": "/contact",
+      "width": 1024,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Contact Page",
+      "imageCount": 21,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/contact-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 1440,
+      "documentWidth": 1425,
+      "route": "/contact",
+      "width": 1440,
+      "runtimeErrors": [],
+      "httpErrors": []
+    },
+    {
+      "title": "Macaws Infotech || Job Details",
+      "imageCount": 21,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/career-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 320,
+      "documentWidth": 305,
+      "route": "/job-details/asset-audit-unavailable",
+      "width": 320,
+      "runtimeErrors": [],
+      "httpErrors": [
+        {
+          "url": "http://localhost:3000/job-details/asset-audit-unavailable",
+          "status": 404,
+          "type": "Document"
+        }
+      ]
+    },
+    {
+      "title": "Macaws Infotech || Job Details",
+      "imageCount": 21,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/career-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 390,
+      "documentWidth": 375,
+      "route": "/job-details/asset-audit-unavailable",
+      "width": 390,
+      "runtimeErrors": [],
+      "httpErrors": [
+        {
+          "url": "http://localhost:3000/job-details/asset-audit-unavailable",
+          "status": 404,
+          "type": "Document"
+        }
+      ]
+    },
+    {
+      "title": "Macaws Infotech || Job Details",
+      "imageCount": 21,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/career-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 768,
+      "documentWidth": 753,
+      "route": "/job-details/asset-audit-unavailable",
+      "width": 768,
+      "runtimeErrors": [],
+      "httpErrors": [
+        {
+          "url": "http://localhost:3000/job-details/asset-audit-unavailable",
+          "status": 404,
+          "type": "Document"
+        }
+      ]
+    },
+    {
+      "title": "Macaws Infotech || Job Details",
+      "imageCount": 21,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/career-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 1024,
+      "documentWidth": 1009,
+      "route": "/job-details/asset-audit-unavailable",
+      "width": 1024,
+      "runtimeErrors": [],
+      "httpErrors": [
+        {
+          "url": "http://localhost:3000/job-details/asset-audit-unavailable",
+          "status": 404,
+          "type": "Document"
+        }
+      ]
+    },
+    {
+      "title": "Macaws Infotech || Job Details",
+      "imageCount": 21,
+      "brokenImages": [],
+      "placeholders": [],
+      "backgrounds": [
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/career-banner.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+          "loaded": true
+        }
+      ],
+      "videos": [],
+      "overflow": false,
+      "viewport": 1440,
+      "documentWidth": 1425,
+      "route": "/job-details/asset-audit-unavailable",
+      "width": 1440,
+      "runtimeErrors": [],
+      "httpErrors": [
+        {
+          "url": "http://localhost:3000/job-details/asset-audit-unavailable",
+          "status": 404,
+          "type": "Document"
+        }
+      ]
+    }
+  ],
+  "interactionChecks": [
+    {
+      "name": "All five homepage solution groups and original full-size diagram",
+      "groups": [
+        {
+          "title": "Macaws Infotech || Homepage",
+          "imageCount": 97,
+          "brokenImages": [],
+          "placeholders": [],
+          "backgrounds": [
+            {
+              "src": "http://localhost:3000/videos/slider1.jpg",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/videos/slider2.jpg",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/assets/images/services/network-security.png",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/assets/images/services/endpoint-security.png",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/assets/images/services/server-security.png",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+              "loaded": true
+            }
+          ],
+          "videos": [
+            {
+              "src": "http://localhost:3000/videos/Macaw1.mp4",
+              "readyState": 4,
+              "width": 900,
+              "height": 500,
+              "error": null
+            },
+            {
+              "src": "http://localhost:3000/assets/videos/corporate-video.mp4",
+              "readyState": 4,
+              "width": 1280,
+              "height": 720,
+              "error": null
+            }
+          ],
+          "overflow": false,
+          "viewport": 1440,
+          "documentWidth": 1425
+        },
+        {
+          "title": "Macaws Infotech || Homepage",
+          "imageCount": 97,
+          "brokenImages": [],
+          "placeholders": [],
+          "backgrounds": [
+            {
+              "src": "http://localhost:3000/videos/slider1.jpg",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/videos/slider2.jpg",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/assets/images/services/identity-and-access-management.png",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/assets/images/services/mobile-device-management.png",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/assets/images/services/ngfw.png",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+              "loaded": true
+            }
+          ],
+          "videos": [
+            {
+              "src": "http://localhost:3000/videos/Macaw1.mp4",
+              "readyState": 4,
+              "width": 900,
+              "height": 500,
+              "error": null
+            },
+            {
+              "src": "http://localhost:3000/assets/videos/corporate-video.mp4",
+              "readyState": 4,
+              "width": 1280,
+              "height": 720,
+              "error": null
+            }
+          ],
+          "overflow": false,
+          "viewport": 1440,
+          "documentWidth": 1425
+        },
+        {
+          "title": "Macaws Infotech || Homepage",
+          "imageCount": 97,
+          "brokenImages": [],
+          "placeholders": [],
+          "backgrounds": [
+            {
+              "src": "http://localhost:3000/videos/slider1.jpg",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/videos/slider2.jpg",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/assets/images/services/iot.png",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/assets/images/services/vulnerability-assessment.png",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/assets/images/services/web-security.png",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+              "loaded": true
+            }
+          ],
+          "videos": [
+            {
+              "src": "http://localhost:3000/videos/Macaw1.mp4",
+              "readyState": 4,
+              "width": 900,
+              "height": 500,
+              "error": null
+            },
+            {
+              "src": "http://localhost:3000/assets/videos/corporate-video.mp4",
+              "readyState": 4,
+              "width": 1280,
+              "height": 720,
+              "error": null
+            }
+          ],
+          "overflow": false,
+          "viewport": 1440,
+          "documentWidth": 1425
+        },
+        {
+          "title": "Macaws Infotech || Homepage",
+          "imageCount": 97,
+          "brokenImages": [],
+          "placeholders": [],
+          "backgrounds": [
+            {
+              "src": "http://localhost:3000/videos/slider1.jpg",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/videos/slider2.jpg",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/assets/images/services/mobile-security.png",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/assets/images/services/dataloss-prevention.png",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/assets/images/services/robotic-process-automation.png",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+              "loaded": true
+            }
+          ],
+          "videos": [
+            {
+              "src": "http://localhost:3000/videos/Macaw1.mp4",
+              "readyState": 4,
+              "width": 900,
+              "height": 500,
+              "error": null
+            },
+            {
+              "src": "http://localhost:3000/assets/videos/corporate-video.mp4",
+              "readyState": 4,
+              "width": 1280,
+              "height": 720,
+              "error": null
+            }
+          ],
+          "overflow": false,
+          "viewport": 1440,
+          "documentWidth": 1425
+        },
+        {
+          "title": "Macaws Infotech || Homepage",
+          "imageCount": 97,
+          "brokenImages": [],
+          "placeholders": [],
+          "backgrounds": [
+            {
+              "src": "http://localhost:3000/videos/slider1.jpg",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/videos/slider2.jpg",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/assets/images/services/mobile-security.png",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/assets/images/services/dataloss-prevention.png",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/assets/images/services/robotic-process-automation.png",
+              "loaded": true
+            },
+            {
+              "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+              "loaded": true
+            }
+          ],
+          "videos": [
+            {
+              "src": "http://localhost:3000/videos/Macaw1.mp4",
+              "readyState": 4,
+              "width": 900,
+              "height": 500,
+              "error": null
+            },
+            {
+              "src": "http://localhost:3000/assets/videos/corporate-video.mp4",
+              "readyState": 4,
+              "width": 1280,
+              "height": 720,
+              "error": null
+            }
+          ],
+          "overflow": false,
+          "viewport": 1440,
+          "documentWidth": 1425
+        }
+      ],
+      "full": "/_next/image?url=%2Fassets%2Fimages%2Fresources%2Fwelcome-one-img-2.png&w=3840&q=75",
+      "lightbox": {
+        "title": "Macaws Infotech || Homepage",
+        "imageCount": 97,
+        "brokenImages": [],
+        "placeholders": [],
+        "backgrounds": [
+          {
+            "src": "http://localhost:3000/videos/slider1.jpg",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3000/videos/slider2.jpg",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3000/assets/images/services/network-security.png",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3000/assets/images/services/endpoint-security.png",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3000/assets/images/services/server-security.png",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+            "loaded": true
+          }
+        ],
+        "videos": [
+          {
+            "src": "http://localhost:3000/videos/Macaw1.mp4",
+            "readyState": 4,
+            "width": 900,
+            "height": 500,
+            "error": null
+          },
+          {
+            "src": "http://localhost:3000/assets/videos/corporate-video.mp4",
+            "readyState": 4,
+            "width": 1280,
+            "height": 720,
+            "error": null
+          }
+        ],
+        "overflow": false,
+        "viewport": 1440,
+        "documentWidth": 1440
+      }
+    },
+    {
+      "name": "Services full-size diagram",
+      "data": {
+        "title": "Macaws Infotech || Services",
+        "imageCount": 23,
+        "brokenImages": [],
+        "placeholders": [],
+        "backgrounds": [
+          {
+            "src": "http://localhost:3000/assets/images/backgrounds/page-header-bg.jpg",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+            "loaded": true
+          }
+        ],
+        "videos": [],
+        "overflow": false,
+        "viewport": 1440,
+        "documentWidth": 1440
+      }
+    },
+    {
+      "name": "Media lightbox",
+      "data": {
+        "title": "Macaws Infotech || Media",
+        "imageCount": 31,
+        "brokenImages": [],
+        "placeholders": [],
+        "backgrounds": [
+          {
+            "src": "http://localhost:3000/assets/images/backgrounds/media-banner.jpg",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3000/assets/images/backgrounds/two-section-bg.jpg",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3000/assets/images/shapes/site-footer-shape-1.png",
+            "loaded": true
+          }
+        ],
+        "videos": [],
+        "overflow": false,
+        "viewport": 1440,
+        "documentWidth": 1440
+      }
+    }
+  ],
+  "directAssets": [
+    {
+      "path": "/assets/images/backgrounds/page-header-bg.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 164568,
+      "sha256": "7ff2ea9ce252e51b67e18de8c084958f4cb67d7d34f6b3b5e8b9ec9a6de1b5c3",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/services/endpoint-security.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 307321,
+      "sha256": "0185eb9c030ce78f489d1c05377c3c44915f8de37af0770aea8b87a25a28e554",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/network-security.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2460,
+      "sha256": "42cd7be1bcf69cd7e1d44c65f7a5e4af3c137cc08b54250310e61231cba677ab",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/services/network-security.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 244981,
+      "sha256": "10b3ae3c30e3eddf291420a176eca6f72a96ee4526fd39380c14246f32dd40d1",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/endpoint-security.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2880,
+      "sha256": "b2d9140db60571e637c66d7f551393ea13239efa97fee116d04fde2487d9fd6f",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/services/server-security.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 232297,
+      "sha256": "059cda3f1c259abe853dbb621f0ff6e00e0321ae90df313b7c38dc44d0a91230",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/server-security.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 5479,
+      "sha256": "7f833e235c3819882c2e6cdd767028b155d1b4f64011387e7061a087abe34a64",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/backgrounds/two-section-bg.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 90190,
+      "sha256": "e31a3c16efb018587c91c0789690336c60685c92f734edef23b775303deec6bb",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/services/email-security.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 178982,
+      "sha256": "cdf69cfb351ff095c789d6fcb620c8017eed214619f4c64664b15a03782794e5",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/email-security.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2655,
+      "sha256": "cf438dfb5480bf853fe091fd7645125444903f70c1a7f4864f10542721f5a19c",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/services/web-security.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 174433,
+      "sha256": "f12ce0075eba040d8ef59b525b6825cf050d7866c0256e07a7b36763b22b7709",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/web-security.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 5158,
+      "sha256": "8582969dd4942e4ad6a44f2ad3fefb46d8906e11d92209560bb360669ff2693d",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/services/ngfw.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 259232,
+      "sha256": "bbb4ac3ca349fa7d0f27e69c146578d43cf93d08eb65ebf38416e66a7eb25cc7",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/ngfw.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4758,
+      "sha256": "81c09fe9175d5e1e6135a3d4d00c60b4e8758d821e68a3d8c08e8c92ad5da5cf",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/services/mobile-security.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 239119,
+      "sha256": "bb09ddf9841f01347d5d4a0684ddd218641cd6e2194fc8523bd1518063c7f326",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/mobile-security.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4748,
+      "sha256": "cc0bd97635fc8097ffde0dafe8cb5f4f7655e5179db156f4fda85cf9c96c5b80",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/services/dataloss-prevention.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 254897,
+      "sha256": "9c721261dcf42c4eab21b6117cd0b6dbb22ac2dfc4c0a1f691df3e369cb556a0",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/dataloss-prevention.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4300,
+      "sha256": "5efc65ce076be6ac519b292d823b3f452e517fd63d70a7d285b6ad853940e4f1",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/services/robotic-process-automation.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 322571,
+      "sha256": "b8b8f898bce2a75be0dc44993a8627664c7d6ed80e7743fbbd616f8b8aad916f",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/robotic-process-automation.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 6066,
+      "sha256": "a7f14f4675c45086584a07af16041edf5edc7caeac73ac251d345f06a3e972d5",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/resources/welcome-one-img-1.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 106509,
+      "sha256": "c481e4e59808932a0050a64d2f9f2e02f62f74612138b10157e7eb9faeaf4820",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/resources/welcome-one-img-1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 202974,
+      "sha256": "cb9cd7d41e0a89e2da4be440cd8bd9a896271ee73ec423ccf2fab90e119e4417",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/backgrounds/media-banner.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 269561,
+      "sha256": "fb63202bc05223900e5ee085a76d8c97669e363471dd73c38323563186ae9076",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/gallery/gallery-img-1-1.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 8922,
+      "sha256": "6bb8c20b3c101967965b61777db71d7124bb5b827859a4dab52101e14897e407",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/gallery/gallery-img-1-2.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 8922,
+      "sha256": "6bb8c20b3c101967965b61777db71d7124bb5b827859a4dab52101e14897e407",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/gallery/gallery-img-1-3.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 8922,
+      "sha256": "6bb8c20b3c101967965b61777db71d7124bb5b827859a4dab52101e14897e407",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/backgrounds/career-new-banner.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 256776,
+      "sha256": "cf6bbd28b17cb04e235b80593f2b395eb4df4086c1f0b765756d6154e61e7822",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/backgrounds/career-banner.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 325536,
+      "sha256": "3c2dd10b57c2e7502cdc04c5c8fb93771868d2379e8fd3307ab4cb70bde84f94",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/backgrounds/industry-banner.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 423724,
+      "sha256": "7c4de85aafc657b59c0275b42c4cddd2bd3d86f1f41bc6aedef7a875fd1eb9f5",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/aws.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1949,
+      "sha256": "4b2d52e31d0c31e18c63b5c8da113dc83bd91e9b125520232c8077aa1f0a8509",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/azure.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4582,
+      "sha256": "c4abb47f491f96f89d73a3b3a630d84503c9d9b5f7ee0631442ff89fec96a949",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/barracuda.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1877,
+      "sha256": "29b0394ad185bda95abdbb16b24db64d8d98c36c5ddb236281bd492140a754bf",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/cato-networks.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2232,
+      "sha256": "136fa14084250a07b0f610bc1fc098279d739d8a1cea3d2a1876235bb5981afd",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/checkpoint.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2012,
+      "sha256": "234da4ed3a011fb7325b2a56377716c7bf8685405b15a73b54ac8d88b1450de7",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/cisco.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 3441,
+      "sha256": "8671c70dfb6368018cb0cdf7c25ebfff9168de54226e3eeabee5a1c8e42d9b46",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/cloudflare.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1900,
+      "sha256": "1c26fd06153ed5aaf274189b01a8345162004a1a7ba831813d11490ff97908df",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/commvault.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2023,
+      "sha256": "28f8c1f059c884e549b1d967c917b7ed9938b213f04f87a3f6b00754dfa2271d",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/crowdstrike.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1811,
+      "sha256": "155a7e1b53c9c459c43c54445ae61fcca212f65b7356c953dcff48515f1aa276",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/data-resolve.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2143,
+      "sha256": "81ce408258f9c479cd29984c01e13c810660d889d7be973a4689d2ae1c4f7957",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/druva.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2208,
+      "sha256": "c6eabd02b657be2ffbeb195570ba3ac9683a745408286806873340ef73242f4d",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/everest-ims.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2275,
+      "sha256": "25148871512db1def94701837ad8e32d2eb6287869731b6f3514f83c74269cbf",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/exabeam.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2109,
+      "sha256": "5b74f20d4b5974f283c573e7fa990a0804f32ca39213822665a912a2987695c0",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/forcepoint.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2104,
+      "sha256": "48567542a93cc3dd78d531cdbb4e147677710d5fd6975769b7b67859308a7cbd",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/fortinet.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2963,
+      "sha256": "4705c55ff693b7fc5ceb467ae548b52fc4a504d1fa99a6013c1ab0fb1a3f28e9",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/google-cloud.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2009,
+      "sha256": "9821fc2bd9018c0b214be7246d696792054e577279874afcb9180afad981df3d",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/infoblox.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1963,
+      "sha256": "b8c4d109ae791f54c9308c17aabb84218ddbca6c6a38ac5451dbb10b300df934",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/kaspersky.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2120,
+      "sha256": "e5e9660ef316dc477e638d99af3e7051ac6d39bcc00238697bfcfb1309875183",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/manageengine.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2001,
+      "sha256": "9f9cf2733f8e8b7432b5ed46c7deba6ae5b29c832fc5c6e15fd8f8dcfd10b839",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/mimecast.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1588,
+      "sha256": "e1e191e734ca2de166830d1e8cc08fe120b6b687b6b2b59c957b4ce3b7346146",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/motadata.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2580,
+      "sha256": "cddc524a6e6ccfbaa924af88375c91a58e6eddfcf8c60926068c9d5d368366b2",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/netskope.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2360,
+      "sha256": "870252fced1200bf63ef5a035233c07aaec0a86c72ce1ad730d0ba72a7fce19f",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/paloalto.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2201,
+      "sha256": "e35e0f89a7ab7b35fee18df33b17fd7e305774a5740d744c973a238c2b547671",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/proofpoint.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1890,
+      "sha256": "897772903edc140bf9eaae0c4afcc8352160bcfbc2b5efabcdfb6ddf1ab040bf",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/qradar.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 3222,
+      "sha256": "270b240d9f40fdd1ae56458085a140d31a4052c273df1b5bd2abe04d5d158fc7",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/rubrik.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2236,
+      "sha256": "ac10d92d53304074746c301061e3fc4d9e46262358660be0dff42ee0ec864b4b",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/seceon.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2352,
+      "sha256": "adae5deb4df84dcac9d525eb63d7472e903d001b8ad0239fc00a50bdafc40cdf",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/sentinelone.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1853,
+      "sha256": "de62028ca68e028367f1047c8921b30efd624645ad1d9e4a0d092aefa5b68fe9",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/sophos.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 3493,
+      "sha256": "db3ec47422c9e0887353e63510e92f2471ede2ef72cb1e3e41cfdc2700fdc6b5",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/soti.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1314,
+      "sha256": "12764b8b9f75c2b976539ff1fd932d1c392c64974a166543810213c6c50ec86d",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/splunk.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2136,
+      "sha256": "2452d20578014158bcf395ccd4a4a02669b5ca41d08c94b480a29c1924d6d9ea",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/tenable.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2735,
+      "sha256": "e4831f4321a3806792c35193732dab528c2a991781c9e0d4d658ab4fcf0cf620",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/trellix.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1378,
+      "sha256": "3b76cd4ff3c68612a8a5867d3aa233f5bb1f68be8cc5d134802064445fc43763",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/veeam.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2051,
+      "sha256": "0d1e3b4d3f85bb817c76fe2b62ecad5986e28ad9bfe9bb2a09b7e40f6c5995ce",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/partners/zscaler.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2301,
+      "sha256": "c90ab7d5675e72b3714a2c180eb2ce846bc755418145fb9c05282cd40491e6eb",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/resources/logo-1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 50803,
+      "sha256": "3057520dcba95b5157a403b562fd0b3a0a7aa4d3134b5f3b9c0194256128611a",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/resources/logo-2.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 5644,
+      "sha256": "3ab2f76227c635f9b0ca355188c06c232360b6ad05b12a94d16a0d4f416ca027",
+      "byteMatch": true
+    },
+    {
+      "path": "/videos/Macaw1.mp4",
+      "status": 200,
+      "contentType": "video/mp4",
+      "bytes": 3313916,
+      "sha256": "70b13ebe1b14ce0ba0f7ced3e147aea1cbceb1dd956e479955dd0d4692328efc",
+      "byteMatch": true
+    },
+    {
+      "path": "/videos/slider1.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 363578,
+      "sha256": "90530107be8c9035ae2981bb0a35bacb5b3d54bcc07bed9ca108d5b27d5fa972",
+      "byteMatch": true
+    },
+    {
+      "path": "/videos/slider2.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 353401,
+      "sha256": "2bdcac9a05318e0408d60bc4fadb262c0bbb91e22389dd26cc22d9fac2adc11e",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/videos/corporate-video.mp4",
+      "status": 200,
+      "contentType": "video/mp4",
+      "bytes": 38067745,
+      "sha256": "09ab56e766c638071f7a459b92beac636c12c2b0f97674c9383ef0b688602b1c",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/resources/corporate-video.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 102422,
+      "sha256": "9572bbd57168a1336655467dc5acee66bf6cc6ed8da61bdf5cf8750a3063746c",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/resources/why-choose-us.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 423389,
+      "sha256": "3076da5c7c81247bb209f6ea86fa752061a208b428ad2ecf434d4400f7a0b271",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/resources/welcome-one-img-2.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 358605,
+      "sha256": "b7278ba5dd3399defa8aed3f560c1ed17053386049bde636063073c65094e39b",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/backgrounds/about-banner.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 288628,
+      "sha256": "35fd1279f5595968ec65c17abf5d90517a5ad14d9f0e964195c8a8d65a780010",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/backgrounds/about-background.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 4052470,
+      "sha256": "1febae78b051808f42e02d4e6d13a812b2b89b6958efbe57c0908179f3c576b6",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/resources/about.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 77674,
+      "sha256": "30e3e5002604d97b4e87fc9f1ba065deb3411043bcc6f18e1ca012473bd2d3b2",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/testimonial/testimonial-1-1.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 23019,
+      "sha256": "1595a02cd90757f84c226d9c78e6e37f25f65d1934535f52e3364f5554fc8a45",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/favicons/favicon.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4781,
+      "sha256": "e170fd0dab2e9a31012e4a902160ebb5ce6f9d647c807d33caa150c320d877c4",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/favicons/apple-touch-icon.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 27928,
+      "sha256": "680125afcd839259d02976d8af5b563c3d377c9c329276e93560cb541919d4fb",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/team/solution-consulting.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 122881,
+      "sha256": "a67af9be101d3ac4967e1c2df0df6c0a8836027564bb33743f70c06f29d3b945",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/team/pre-sales.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 86560,
+      "sha256": "c1dfc4c9b41a4a8184346a9f6677de28e7cb7d6de3f83ff38f481cb818949f4a",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/team/post-sales.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 98162,
+      "sha256": "4d44abb28d10e8bad3cdc499d90049cded81580cbddad10a0a14abba5030ac77",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/team/customer-support.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 85130,
+      "sha256": "4dbbc9c7e289ad704bdeb49844cfd44af7d3d3f782fc7a337d2ccd83c4e310a5",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/cloud-security.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 3558,
+      "sha256": "9a1426cdb01f963f6cd42bec1637bfa61a31794382ef0d858e3f7b414d82f41e",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/services/identity-and-access-management.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 158580,
+      "sha256": "6704f9ea3bfa10a48f4b5a5e70bb3866143fed67f886c65951c62fcedee90a68",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/identity-and-access-management.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4038,
+      "sha256": "faac2ccacfb1912dcf4be1a966e105e6039277fd51a018b7eed8d26d10372a5c",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/services/mobile-device-management.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 225214,
+      "sha256": "bfc5b31bc698af332427a045a7010a4660561e8da5569ba215db8d6ef2f63866",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/mobile-device-management.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4105,
+      "sha256": "57ac33784ff5dcab24ca804d06df0a5d661681bad034cf77870e9221425923db",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/dc-dr.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4145,
+      "sha256": "257901d71ff84ec00c6ed91736d092334572adf0b85bc6f9f892eb16a9bdcb1e",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/services/iot.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 86849,
+      "sha256": "8571752b7e6433b081d23d10bce5da38739920c78b3d7e2711ed62d04df7c544",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/iot.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 3107,
+      "sha256": "5cd58d16f4b5ca795431ed886a8d42d5a62087d21bd27ee403f6ab7a8137b14f",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/services/vulnerability-assessment.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 120837,
+      "sha256": "fe3322c2c0ca10d230b8ef7e091cd81bf1f4c600c342e1af4d8d757241bace63",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/vulnerability-assessment.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4235,
+      "sha256": "6dfca53ab3623adadc452c5525835f43d8d01aa7622f827ca12931fa40f681d1",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/browser-security.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 3404,
+      "sha256": "4979788e005a13c85f85dc335b0334b516483e3228774ebf5d364ae961bc8355",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/sase.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4318,
+      "sha256": "1111251371fcac1d0926f4af48e2e69bcbe959c2ef1941734e4f9fdd8084c32b",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/siem.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 3567,
+      "sha256": "0eb12766475958238643e91d23979cdfd0793afc3851b5b6a94eaaff39ec0f47",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/ai.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4547,
+      "sha256": "bec079b233e3f1e1a2ed04a50d20199966f821a28611bf9be552d9188ba328ea",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/ztna-ztsa.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4285,
+      "sha256": "7a24735ede7681450270eef2b65186434a7776fbf96de3ba0425fe297901f7b2",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/dlp.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 3414,
+      "sha256": "30bfe8cfc5444b80e30d24e25180d1ba23a212af0dcc3be425414d8df9ac5b77",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/mission.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 17771,
+      "sha256": "fa1d257059cb4249d53e58403b2c7eaa224aa3ef77b0abfc9708e28b1d80c1a7",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/mission1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 17239,
+      "sha256": "670f910c50d25dd54d19aef50b5fbde0ede77b57a78c39b642158e9e041cb1a9",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/vision.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 15260,
+      "sha256": "646293e9ef095e671d00d7eec4678605aa2e5566fea67f243adbe43dd0ad2dd9",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/vision1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 15031,
+      "sha256": "e3f5008c7796dbfd6e1fd2343db6201c77b53e366a676f476548dc6ca22870c1",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/values.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 16399,
+      "sha256": "8ae22dee412e31c2f3c179df299804507a70bbb9a1aa298f67e614d693d42871",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/values1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 15929,
+      "sha256": "cebc6504d1a71fa0657de492ea2f27fbd1f914c04f1737dcbcd3cf37d373bcf6",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/linkedin.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 581,
+      "sha256": "1dbd2f1ff5806e7f3179b8aafbb1ae38399970292f358c5d5142d4f69d30d10f",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/linkedin1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 582,
+      "sha256": "19a5e8acd37d28779abe3f6c0911326b42e04fbad2553b319e008a41edd6f8a7",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/twitter.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 779,
+      "sha256": "cfb50962ab8233cea0e38a52afad1c95bf3dc0f90fa5007efc6b3edfe6784ec4",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/twitter1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 881,
+      "sha256": "e98d8ebd3a3930258a9c983cba7726cbd5b8964ea58f4d044f1e6352019703f2",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/facebook.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 724,
+      "sha256": "886ad222c8398c2f48a56e7d932dd23cba6fc92df6e29dddf8b35b93bc827547",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/facebook1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 774,
+      "sha256": "1c15beb3dd30266c39562eb7c21fc59abaca146ae85d37c46c5a3667266f60e6",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/whatsapp.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 30559,
+      "sha256": "92dbd9610c5bf463746836b0d71372422e54cf121e95581afb34622662acc024",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/backgrounds/contact-banner.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 104954,
+      "sha256": "7ed89b9893c1daa491440056fac69696a31e924b67c8851a91375c7eb896e3de",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/shapes/site-footer-shape-1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 50990,
+      "sha256": "b88cab897005e2379b408bb558bd7e60b28a37caa3f357617b0dce9bd7667b99",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/backgrounds/industry-new-banner.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 263416,
+      "sha256": "5eb413c00b708720b892b0e8bfb7671ade45be9a5f1409b3b62f6e6f51ba5952",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/bfsi.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 12291,
+      "sha256": "8842ad158fb0c4e853f60eb155f23b65c2f588919cfffa9129309e28c2a6ce53",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/manufacturing.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 17338,
+      "sha256": "e0ee08df9aae0d6b04242e958e69f90101c2c8bd8485fc1acdece1dd216c2968",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/healthcare.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 16997,
+      "sha256": "73f07358bc1bfe44dafec4e9619de14c0de46547ccd60eb046e0b6872144b793",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/pharmaceutical.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 13294,
+      "sha256": "12185454f967291fc8f06ee2fc90318c1e3a107cf2b3dcdca4b856cf3b98001f",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/education.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 13961,
+      "sha256": "514b5e52dedb2340396ae512f0c8ee860a5b4b0100c07926a5c71d0adcca0257",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/government.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 6884,
+      "sha256": "b6f0b6355cf8b9918d012860919891b752f8ae964437defe598e37a985b2dd0a",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/media.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 14555,
+      "sha256": "ead6d46f3080549c1e5f0137d33abf16a95f040d313cc7775091bab8c8015d28",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/energy.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 4296,
+      "sha256": "ec0a977522aa12af6e4db6f6c6ee3064149123e1f0f462afa134dde19640b69f",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/telecom.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 17762,
+      "sha256": "36f6c28fc6468c2c5794121d34d2714b01b3da74248d16dda18d5895b65c3df5",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/mining.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 18531,
+      "sha256": "987894e6a9876d71f6c70c6b5dd5a4d74391bcf11b318c511807565bbf38e343",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/it.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 14740,
+      "sha256": "017309e410368e0155c5de442614d84f597e326a2fa5154000fa902b1d4bf168",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/science.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 19357,
+      "sha256": "d6c279046fba4d3979e495aa54ab3de7e8b5500a753865121f1574fdcc12a6ec",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/automobile.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 13545,
+      "sha256": "92ffc77b53f22ef39339260a184eeb28673e27fb512f8e9bae690c5da121f5e9",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/hospitality.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 11184,
+      "sha256": "7dcc8bfe658e4e9808bbdd57f632e6048506d2947ae4698e5ac8c8bec052849b",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/ites.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 13634,
+      "sha256": "c6a9df131d2daaa3d3bd47c7f788b4e871fd2b7c86a438d56afa2d527ad73abb",
+      "byteMatch": true
+    },
+    {
+      "path": "/assets/images/icon/bpm.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 15612,
+      "sha256": "5e61b844b964842960357f2c941371dcfddd7dc5bebf732bf145179d1745fc3d",
+      "byteMatch": true
+    },
+    {
+      "path": "/downloads/corporate-profile.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "bytes": 1418752,
+      "sha256": "36a15929accd2f51716e21e78815d0dd19eb7a78decf567635dc4a4e4f90c233",
+      "byteMatch": true
+    }
+  ],
+  "screenshots": "C:\\Users\\OJ\\AppData\\Local\\Temp\\macaws-asset-review\\screenshots"
+}

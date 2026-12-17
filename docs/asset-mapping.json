@@ -1,0 +1,1276 @@
+[
+  {
+    "previous": "/placeholders/remaining/backgrounds/page-header-bg.svg",
+    "target": "/assets/images/backgrounds/page-header-bg.jpg",
+    "source": "assets/images/backgrounds/page-header-bg.jpg",
+    "group": "remaining-manifest",
+    "sha256": "7ff2ea9ce252e51b67e18de8c084958f4cb67d7d34f6b3b5e8b9ec9a6de1b5c3"
+  },
+  {
+    "previous": "/placeholders/remaining/services/endpoint-security.svg",
+    "target": "/assets/images/services/endpoint-security.png",
+    "source": "assets/images/services/endpoint-security.png",
+    "group": "remaining-manifest",
+    "sha256": "0185eb9c030ce78f489d1c05377c3c44915f8de37af0770aea8b87a25a28e554"
+  },
+  {
+    "previous": "/placeholders/remaining/icon/network-security.svg",
+    "target": "/assets/images/icon/network-security.png",
+    "source": "assets/images/icon/network-security.png",
+    "group": "remaining-manifest",
+    "sha256": "42cd7be1bcf69cd7e1d44c65f7a5e4af3c137cc08b54250310e61231cba677ab"
+  },
+  {
+    "previous": "/placeholders/remaining/services/network-security.svg",
+    "target": "/assets/images/services/network-security.png",
+    "source": "assets/images/services/network-security.png",
+    "group": "remaining-manifest",
+    "sha256": "10b3ae3c30e3eddf291420a176eca6f72a96ee4526fd39380c14246f32dd40d1"
+  },
+  {
+    "previous": "/placeholders/remaining/icon/endpoint-security.svg",
+    "target": "/assets/images/icon/endpoint-security.png",
+    "source": "assets/images/icon/endpoint-security.png",
+    "group": "remaining-manifest",
+    "sha256": "b2d9140db60571e637c66d7f551393ea13239efa97fee116d04fde2487d9fd6f"
+  },
+  {
+    "previous": "/placeholders/remaining/services/server-security.svg",
+    "target": "/assets/images/services/server-security.png",
+    "source": "assets/images/services/server-security.png",
+    "group": "remaining-manifest",
+    "sha256": "059cda3f1c259abe853dbb621f0ff6e00e0321ae90df313b7c38dc44d0a91230"
+  },
+  {
+    "previous": "/placeholders/remaining/icon/server-security.svg",
+    "target": "/assets/images/icon/server-security.png",
+    "source": "assets/images/icon/server-security.png",
+    "group": "remaining-manifest",
+    "sha256": "7f833e235c3819882c2e6cdd767028b155d1b4f64011387e7061a087abe34a64"
+  },
+  {
+    "previous": "/placeholders/remaining/backgrounds/two-section-bg.svg",
+    "target": "/assets/images/backgrounds/two-section-bg.jpg",
+    "source": "assets/images/backgrounds/two-section-bg.jpg",
+    "group": "remaining-manifest",
+    "sha256": "e31a3c16efb018587c91c0789690336c60685c92f734edef23b775303deec6bb"
+  },
+  {
+    "previous": "/placeholders/remaining/services/email-security.svg",
+    "target": "/assets/images/services/email-security.png",
+    "source": "assets/images/services/email-security.png",
+    "group": "remaining-manifest",
+    "sha256": "cdf69cfb351ff095c789d6fcb620c8017eed214619f4c64664b15a03782794e5"
+  },
+  {
+    "previous": "/placeholders/remaining/icon/email-security.svg",
+    "target": "/assets/images/icon/email-security.png",
+    "source": "assets/images/icon/email-security.png",
+    "group": "remaining-manifest",
+    "sha256": "cf438dfb5480bf853fe091fd7645125444903f70c1a7f4864f10542721f5a19c"
+  },
+  {
+    "previous": "/placeholders/remaining/services/web-security.svg",
+    "target": "/assets/images/services/web-security.png",
+    "source": "assets/images/services/web-security.png",
+    "group": "remaining-manifest",
+    "sha256": "f12ce0075eba040d8ef59b525b6825cf050d7866c0256e07a7b36763b22b7709"
+  },
+  {
+    "previous": "/placeholders/remaining/icon/web-security.svg",
+    "target": "/assets/images/icon/web-security.png",
+    "source": "assets/images/icon/web-security.png",
+    "group": "remaining-manifest",
+    "sha256": "8582969dd4942e4ad6a44f2ad3fefb46d8906e11d92209560bb360669ff2693d"
+  },
+  {
+    "previous": "/placeholders/remaining/services/ngfw.svg",
+    "target": "/assets/images/services/ngfw.png",
+    "source": "assets/images/services/ngfw.png",
+    "group": "remaining-manifest",
+    "sha256": "bbb4ac3ca349fa7d0f27e69c146578d43cf93d08eb65ebf38416e66a7eb25cc7"
+  },
+  {
+    "previous": "/placeholders/remaining/icon/ngfw.svg",
+    "target": "/assets/images/icon/ngfw.png",
+    "source": "assets/images/icon/ngfw.png",
+    "group": "remaining-manifest",
+    "sha256": "81c09fe9175d5e1e6135a3d4d00c60b4e8758d821e68a3d8c08e8c92ad5da5cf"
+  },
+  {
+    "previous": "/placeholders/remaining/services/mobile-security.svg",
+    "target": "/assets/images/services/mobile-security.png",
+    "source": "assets/images/services/mobile-security.png",
+    "group": "remaining-manifest",
+    "sha256": "bb09ddf9841f01347d5d4a0684ddd218641cd6e2194fc8523bd1518063c7f326"
+  },
+  {
+    "previous": "/placeholders/remaining/icon/mobile-security.svg",
+    "target": "/assets/images/icon/mobile-security.png",
+    "source": "assets/images/icon/mobile-security.png",
+    "group": "remaining-manifest",
+    "sha256": "cc0bd97635fc8097ffde0dafe8cb5f4f7655e5179db156f4fda85cf9c96c5b80"
+  },
+  {
+    "previous": "/placeholders/remaining/services/dataloss-prevention.svg",
+    "target": "/assets/images/services/dataloss-prevention.png",
+    "source": "assets/images/services/dataloss-prevention.png",
+    "group": "remaining-manifest",
+    "sha256": "9c721261dcf42c4eab21b6117cd0b6dbb22ac2dfc4c0a1f691df3e369cb556a0"
+  },
+  {
+    "previous": "/placeholders/remaining/icon/dataloss-prevention.svg",
+    "target": "/assets/images/icon/dataloss-prevention.png",
+    "source": "assets/images/icon/dataloss-prevention.png",
+    "group": "remaining-manifest",
+    "sha256": "5efc65ce076be6ac519b292d823b3f452e517fd63d70a7d285b6ad853940e4f1"
+  },
+  {
+    "previous": "/placeholders/remaining/services/robotic-process-automation.svg",
+    "target": "/assets/images/services/robotic-process-automation.png",
+    "source": "assets/images/services/robotic-process-automation.png",
+    "group": "remaining-manifest",
+    "sha256": "b8b8f898bce2a75be0dc44993a8627664c7d6ed80e7743fbbd616f8b8aad916f"
+  },
+  {
+    "previous": "/placeholders/remaining/icon/robotic-process-automation.svg",
+    "target": "/assets/images/icon/robotic-process-automation.png",
+    "source": "assets/images/icon/robotic-process-automation.png",
+    "group": "remaining-manifest",
+    "sha256": "a7f14f4675c45086584a07af16041edf5edc7caeac73ac251d345f06a3e972d5"
+  },
+  {
+    "previous": "/placeholders/remaining/resources/welcome-one-img-1.jpg.svg",
+    "target": "/assets/images/resources/welcome-one-img-1.jpg",
+    "source": "assets/images/resources/welcome-one-img-1.jpg",
+    "group": "remaining-manifest",
+    "sha256": "c481e4e59808932a0050a64d2f9f2e02f62f74612138b10157e7eb9faeaf4820"
+  },
+  {
+    "previous": "/placeholders/remaining/resources/welcome-one-img-1.png.svg",
+    "target": "/assets/images/resources/welcome-one-img-1.png",
+    "source": "assets/images/resources/welcome-one-img-1.png",
+    "group": "remaining-manifest",
+    "sha256": "cb9cd7d41e0a89e2da4be440cd8bd9a896271ee73ec423ccf2fab90e119e4417"
+  },
+  {
+    "previous": "/placeholders/remaining/backgrounds/media-banner.svg",
+    "target": "/assets/images/backgrounds/media-banner.jpg",
+    "source": "assets/images/backgrounds/media-banner.jpg",
+    "group": "remaining-manifest",
+    "sha256": "fb63202bc05223900e5ee085a76d8c97669e363471dd73c38323563186ae9076"
+  },
+  {
+    "previous": "/placeholders/remaining/gallery/gallery-img-1-1.svg",
+    "target": "/assets/images/gallery/gallery-img-1-1.jpg",
+    "source": "assets/images/gallery/gallery-img-1-1.jpg",
+    "group": "remaining-manifest",
+    "sha256": "6bb8c20b3c101967965b61777db71d7124bb5b827859a4dab52101e14897e407"
+  },
+  {
+    "previous": "/placeholders/remaining/gallery/gallery-img-1-2.svg",
+    "target": "/assets/images/gallery/gallery-img-1-2.jpg",
+    "source": "assets/images/gallery/gallery-img-1-2.jpg",
+    "group": "remaining-manifest",
+    "sha256": "6bb8c20b3c101967965b61777db71d7124bb5b827859a4dab52101e14897e407"
+  },
+  {
+    "previous": "/placeholders/remaining/gallery/gallery-img-1-3.svg",
+    "target": "/assets/images/gallery/gallery-img-1-3.jpg",
+    "source": "assets/images/gallery/gallery-img-1-3.jpg",
+    "group": "remaining-manifest",
+    "sha256": "6bb8c20b3c101967965b61777db71d7124bb5b827859a4dab52101e14897e407"
+  },
+  {
+    "previous": "/placeholders/remaining/backgrounds/career-new-banner.svg",
+    "target": "/assets/images/backgrounds/career-new-banner.jpg",
+    "source": "assets/images/backgrounds/career-new-banner.jpg",
+    "group": "remaining-manifest",
+    "sha256": "cf6bbd28b17cb04e235b80593f2b395eb4df4086c1f0b765756d6154e61e7822"
+  },
+  {
+    "previous": "/placeholders/remaining/backgrounds/career-banner.svg",
+    "target": "/assets/images/backgrounds/career-banner.jpg",
+    "source": "assets/images/backgrounds/career-banner.jpg",
+    "group": "remaining-manifest",
+    "sha256": "3c2dd10b57c2e7502cdc04c5c8fb93771868d2379e8fd3307ab4cb70bde84f94"
+  },
+  {
+    "previous": "/placeholders/remaining/backgrounds/industry-banner.svg",
+    "target": "/assets/images/backgrounds/industry-banner.jpg",
+    "source": "assets/images/backgrounds/industry-banner.jpg",
+    "group": "remaining-manifest",
+    "sha256": "7c4de85aafc657b59c0275b42c4cddd2bd3d86f1f41bc6aedef7a875fd1eb9f5"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/aws.svg",
+    "target": "/assets/images/partners/aws.png",
+    "source": "assets/images/partners/aws.png",
+    "group": "remaining-manifest",
+    "sha256": "4b2d52e31d0c31e18c63b5c8da113dc83bd91e9b125520232c8077aa1f0a8509"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/azure.svg",
+    "target": "/assets/images/partners/azure.png",
+    "source": "assets/images/partners/azure.png",
+    "group": "remaining-manifest",
+    "sha256": "c4abb47f491f96f89d73a3b3a630d84503c9d9b5f7ee0631442ff89fec96a949"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/barracuda.svg",
+    "target": "/assets/images/partners/barracuda.png",
+    "source": "assets/images/partners/barracuda.png",
+    "group": "remaining-manifest",
+    "sha256": "29b0394ad185bda95abdbb16b24db64d8d98c36c5ddb236281bd492140a754bf"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/cato-networks.svg",
+    "target": "/assets/images/partners/cato-networks.png",
+    "source": "assets/images/partners/cato-networks.png",
+    "group": "remaining-manifest",
+    "sha256": "136fa14084250a07b0f610bc1fc098279d739d8a1cea3d2a1876235bb5981afd"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/checkpoint.svg",
+    "target": "/assets/images/partners/checkpoint.png",
+    "source": "assets/images/partners/checkpoint.png",
+    "group": "remaining-manifest",
+    "sha256": "234da4ed3a011fb7325b2a56377716c7bf8685405b15a73b54ac8d88b1450de7"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/cisco.svg",
+    "target": "/assets/images/partners/cisco.png",
+    "source": "assets/images/partners/cisco.png",
+    "group": "remaining-manifest",
+    "sha256": "8671c70dfb6368018cb0cdf7c25ebfff9168de54226e3eeabee5a1c8e42d9b46"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/cloudflare.svg",
+    "target": "/assets/images/partners/cloudflare.png",
+    "source": "assets/images/partners/cloudflare.png",
+    "group": "remaining-manifest",
+    "sha256": "1c26fd06153ed5aaf274189b01a8345162004a1a7ba831813d11490ff97908df"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/commvault.svg",
+    "target": "/assets/images/partners/commvault.png",
+    "source": "assets/images/partners/commvault.png",
+    "group": "remaining-manifest",
+    "sha256": "28f8c1f059c884e549b1d967c917b7ed9938b213f04f87a3f6b00754dfa2271d"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/crowdstrike.svg",
+    "target": "/assets/images/partners/crowdstrike.png",
+    "source": "assets/images/partners/crowdstrike.png",
+    "group": "remaining-manifest",
+    "sha256": "155a7e1b53c9c459c43c54445ae61fcca212f65b7356c953dcff48515f1aa276"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/data-resolve.svg",
+    "target": "/assets/images/partners/data-resolve.png",
+    "source": "assets/images/partners/data-resolve.png",
+    "group": "remaining-manifest",
+    "sha256": "81ce408258f9c479cd29984c01e13c810660d889d7be973a4689d2ae1c4f7957"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/druva.svg",
+    "target": "/assets/images/partners/druva.png",
+    "source": "assets/images/partners/druva.png",
+    "group": "remaining-manifest",
+    "sha256": "c6eabd02b657be2ffbeb195570ba3ac9683a745408286806873340ef73242f4d"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/everest-ims.svg",
+    "target": "/assets/images/partners/everest-ims.png",
+    "source": "assets/images/partners/everest-ims.png",
+    "group": "remaining-manifest",
+    "sha256": "25148871512db1def94701837ad8e32d2eb6287869731b6f3514f83c74269cbf"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/exabeam.svg",
+    "target": "/assets/images/partners/exabeam.png",
+    "source": "assets/images/partners/exabeam.png",
+    "group": "remaining-manifest",
+    "sha256": "5b74f20d4b5974f283c573e7fa990a0804f32ca39213822665a912a2987695c0"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/forcepoint.svg",
+    "target": "/assets/images/partners/forcepoint.png",
+    "source": "assets/images/partners/forcepoint.png",
+    "group": "remaining-manifest",
+    "sha256": "48567542a93cc3dd78d531cdbb4e147677710d5fd6975769b7b67859308a7cbd"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/fortinet.svg",
+    "target": "/assets/images/partners/fortinet.png",
+    "source": "assets/images/partners/fortinet.png",
+    "group": "remaining-manifest",
+    "sha256": "4705c55ff693b7fc5ceb467ae548b52fc4a504d1fa99a6013c1ab0fb1a3f28e9"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/google-cloud.svg",
+    "target": "/assets/images/partners/google-cloud.png",
+    "source": "assets/images/partners/google-cloud.png",
+    "group": "remaining-manifest",
+    "sha256": "9821fc2bd9018c0b214be7246d696792054e577279874afcb9180afad981df3d"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/infoblox.svg",
+    "target": "/assets/images/partners/infoblox.png",
+    "source": "assets/images/partners/infoblox.png",
+    "group": "remaining-manifest",
+    "sha256": "b8c4d109ae791f54c9308c17aabb84218ddbca6c6a38ac5451dbb10b300df934"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/kaspersky.svg",
+    "target": "/assets/images/partners/kaspersky.png",
+    "source": "assets/images/partners/kaspersky.png",
+    "group": "remaining-manifest",
+    "sha256": "e5e9660ef316dc477e638d99af3e7051ac6d39bcc00238697bfcfb1309875183"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/manageengine.svg",
+    "target": "/assets/images/partners/manageengine.png",
+    "source": "assets/images/partners/manageengine.png",
+    "group": "remaining-manifest",
+    "sha256": "9f9cf2733f8e8b7432b5ed46c7deba6ae5b29c832fc5c6e15fd8f8dcfd10b839"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/mimecast.svg",
+    "target": "/assets/images/partners/mimecast.png",
+    "source": "assets/images/partners/mimecast.png",
+    "group": "remaining-manifest",
+    "sha256": "e1e191e734ca2de166830d1e8cc08fe120b6b687b6b2b59c957b4ce3b7346146"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/motadata.svg",
+    "target": "/assets/images/partners/motadata.png",
+    "source": "assets/images/partners/motadata.png",
+    "group": "remaining-manifest",
+    "sha256": "cddc524a6e6ccfbaa924af88375c91a58e6eddfcf8c60926068c9d5d368366b2"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/netskope.svg",
+    "target": "/assets/images/partners/netskope.png",
+    "source": "assets/images/partners/netskope.png",
+    "group": "remaining-manifest",
+    "sha256": "870252fced1200bf63ef5a035233c07aaec0a86c72ce1ad730d0ba72a7fce19f"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/paloalto.svg",
+    "target": "/assets/images/partners/paloalto.png",
+    "source": "assets/images/partners/paloalto.png",
+    "group": "remaining-manifest",
+    "sha256": "e35e0f89a7ab7b35fee18df33b17fd7e305774a5740d744c973a238c2b547671"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/proofpoint.svg",
+    "target": "/assets/images/partners/proofpoint.png",
+    "source": "assets/images/partners/proofpoint.png",
+    "group": "remaining-manifest",
+    "sha256": "897772903edc140bf9eaae0c4afcc8352160bcfbc2b5efabcdfb6ddf1ab040bf"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/qradar.svg",
+    "target": "/assets/images/partners/qradar.png",
+    "source": "assets/images/partners/qradar.png",
+    "group": "remaining-manifest",
+    "sha256": "270b240d9f40fdd1ae56458085a140d31a4052c273df1b5bd2abe04d5d158fc7"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/rubrik.svg",
+    "target": "/assets/images/partners/rubrik.png",
+    "source": "assets/images/partners/rubrik.png",
+    "group": "remaining-manifest",
+    "sha256": "ac10d92d53304074746c301061e3fc4d9e46262358660be0dff42ee0ec864b4b"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/seceon.svg",
+    "target": "/assets/images/partners/seceon.png",
+    "source": "assets/images/partners/seceon.png",
+    "group": "remaining-manifest",
+    "sha256": "adae5deb4df84dcac9d525eb63d7472e903d001b8ad0239fc00a50bdafc40cdf"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/sentinelone.svg",
+    "target": "/assets/images/partners/sentinelone.png",
+    "source": "assets/images/partners/sentinelone.png",
+    "group": "remaining-manifest",
+    "sha256": "de62028ca68e028367f1047c8921b30efd624645ad1d9e4a0d092aefa5b68fe9"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/sophos.svg",
+    "target": "/assets/images/partners/sophos.png",
+    "source": "assets/images/partners/sophos.png",
+    "group": "remaining-manifest",
+    "sha256": "db3ec47422c9e0887353e63510e92f2471ede2ef72cb1e3e41cfdc2700fdc6b5"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/soti.svg",
+    "target": "/assets/images/partners/soti.png",
+    "source": "assets/images/partners/soti.png",
+    "group": "remaining-manifest",
+    "sha256": "12764b8b9f75c2b976539ff1fd932d1c392c64974a166543810213c6c50ec86d"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/splunk.svg",
+    "target": "/assets/images/partners/splunk.png",
+    "source": "assets/images/partners/splunk.png",
+    "group": "remaining-manifest",
+    "sha256": "2452d20578014158bcf395ccd4a4a02669b5ca41d08c94b480a29c1924d6d9ea"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/tenable.svg",
+    "target": "/assets/images/partners/tenable.png",
+    "source": "assets/images/partners/tenable.png",
+    "group": "remaining-manifest",
+    "sha256": "e4831f4321a3806792c35193732dab528c2a991781c9e0d4d658ab4fcf0cf620"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/trellix.svg",
+    "target": "/assets/images/partners/trellix.png",
+    "source": "assets/images/partners/trellix.png",
+    "group": "remaining-manifest",
+    "sha256": "3b76cd4ff3c68612a8a5867d3aa233f5bb1f68be8cc5d134802064445fc43763"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/veeam.svg",
+    "target": "/assets/images/partners/veeam.png",
+    "source": "assets/images/partners/veeam.png",
+    "group": "remaining-manifest",
+    "sha256": "0d1e3b4d3f85bb817c76fe2b62ecad5986e28ad9bfe9bb2a09b7e40f6c5995ce"
+  },
+  {
+    "previous": "/placeholders/remaining/partners/zscaler.svg",
+    "target": "/assets/images/partners/zscaler.png",
+    "source": "assets/images/partners/zscaler.png",
+    "group": "remaining-manifest",
+    "sha256": "c90ab7d5675e72b3714a2c180eb2ce846bc755418145fb9c05282cd40491e6eb"
+  },
+  {
+    "previous": "/placeholders/logo.svg",
+    "target": "/assets/images/resources/logo-1.png",
+    "source": "assets/images/resources/logo-1.png",
+    "group": "existing-pages",
+    "sha256": "3057520dcba95b5157a403b562fd0b3a0a7aa4d3134b5f3b9c0194256128611a"
+  },
+  {
+    "previous": "mobile drawer logo",
+    "target": "/assets/images/resources/logo-2.png",
+    "source": "assets/images/resources/logo-2.png",
+    "group": "existing-pages",
+    "sha256": "3ab2f76227c635f9b0ca355188c06c232360b6ad05b12a94d16a0d4f416ca027"
+  },
+  {
+    "previous": "/placeholders/hero-1.svg + /videos/placeholder.webm (hero)",
+    "target": "/videos/Macaw1.mp4",
+    "source": "videos/Macaw1.mp4",
+    "group": "existing-pages",
+    "sha256": "70b13ebe1b14ce0ba0f7ced3e147aea1cbceb1dd956e479955dd0d4692328efc"
+  },
+  {
+    "previous": "/placeholders/hero-2.svg",
+    "target": "/videos/slider1.jpg",
+    "source": "videos/slider1.jpg",
+    "group": "existing-pages",
+    "sha256": "90530107be8c9035ae2981bb0a35bacb5b3d54bcc07bed9ca108d5b27d5fa972"
+  },
+  {
+    "previous": "/placeholders/hero-3.svg",
+    "target": "/videos/slider2.jpg",
+    "source": "videos/slider2.jpg",
+    "group": "existing-pages",
+    "sha256": "2bdcac9a05318e0408d60bc4fadb262c0bbb91e22389dd26cc22d9fac2adc11e"
+  },
+  {
+    "previous": "/videos/placeholder.webm (company)",
+    "target": "/assets/videos/corporate-video.mp4",
+    "source": "assets/videos/corporate-video.mp4",
+    "group": "existing-pages",
+    "sha256": "09ab56e766c638071f7a459b92beac636c12c2b0f97674c9383ef0b688602b1c"
+  },
+  {
+    "previous": "/placeholders/video.svg",
+    "target": "/assets/images/resources/corporate-video.jpg",
+    "source": "assets/images/resources/corporate-video.jpg",
+    "group": "existing-pages",
+    "sha256": "9572bbd57168a1336655467dc5acee66bf6cc6ed8da61bdf5cf8750a3063746c"
+  },
+  {
+    "previous": "/placeholders/feature.svg",
+    "target": "/assets/images/resources/why-choose-us.jpg",
+    "source": "assets/images/resources/why-choose-us.jpg",
+    "group": "existing-pages",
+    "sha256": "3076da5c7c81247bb209f6ea86fa752061a208b428ad2ecf434d4400f7a0b271"
+  },
+  {
+    "previous": "/placeholders/services.svg (thumbnail)",
+    "target": "/assets/images/resources/welcome-one-img-1.png",
+    "source": "assets/images/resources/welcome-one-img-1.png",
+    "group": "existing-pages",
+    "sha256": "cb9cd7d41e0a89e2da4be440cd8bd9a896271ee73ec423ccf2fab90e119e4417"
+  },
+  {
+    "previous": "/placeholders/services.svg (homepage lightbox)",
+    "target": "/assets/images/resources/welcome-one-img-2.png",
+    "source": "assets/images/resources/welcome-one-img-2.png",
+    "group": "existing-pages",
+    "sha256": "b7278ba5dd3399defa8aed3f560c1ed17053386049bde636063073c65094e39b"
+  },
+  {
+    "previous": "/placeholders/about/banner.svg",
+    "target": "/assets/images/backgrounds/about-banner.jpg",
+    "source": "assets/images/backgrounds/about-banner.jpg",
+    "group": "existing-pages",
+    "sha256": "35fd1279f5595968ec65c17abf5d90517a5ad14d9f0e964195c8a8d65a780010"
+  },
+  {
+    "previous": "/placeholders/about/principles.svg",
+    "target": "/assets/images/backgrounds/about-background.jpg",
+    "source": "assets/images/backgrounds/about-background.jpg",
+    "group": "existing-pages",
+    "sha256": "1febae78b051808f42e02d4e6d13a812b2b89b6958efbe57c0908179f3c576b6"
+  },
+  {
+    "previous": "/placeholders/about/story.svg",
+    "target": "/assets/images/resources/about.jpg",
+    "source": "assets/images/resources/about.jpg",
+    "group": "existing-pages",
+    "sha256": "30e3e5002604d97b4e87fc9f1ba065deb3411043bcc6f18e1ca012473bd2d3b2"
+  },
+  {
+    "previous": "/placeholders/about/founder.svg",
+    "target": "/assets/images/testimonial/testimonial-1-1.jpg",
+    "source": "assets/images/testimonial/testimonial-1-1.jpg",
+    "group": "existing-pages",
+    "sha256": "1595a02cd90757f84c226d9c78e6e37f25f65d1934535f52e3364f5554fc8a45"
+  },
+  {
+    "previous": "/icons/favicon.png",
+    "target": "/assets/images/favicons/favicon.png",
+    "source": "assets/images/favicons/favicon.png",
+    "group": "existing-pages",
+    "sha256": "e170fd0dab2e9a31012e4a902160ebb5ce6f9d647c807d33caa150c320d877c4"
+  },
+  {
+    "previous": "Apple touch icon",
+    "target": "/assets/images/favicons/apple-touch-icon.png",
+    "source": "assets/images/favicons/apple-touch-icon.png",
+    "group": "existing-pages",
+    "sha256": "680125afcd839259d02976d8af5b563c3d377c9c329276e93560cb541919d4fb"
+  },
+  {
+    "previous": "/placeholders/about/team-1.svg",
+    "target": "/assets/images/team/solution-consulting.jpg",
+    "source": "assets/images/team/solution-consulting.jpg",
+    "group": "existing-pages",
+    "sha256": "a67af9be101d3ac4967e1c2df0df6c0a8836027564bb33743f70c06f29d3b945"
+  },
+  {
+    "previous": "/placeholders/about/team-2.svg",
+    "target": "/assets/images/team/pre-sales.jpg",
+    "source": "assets/images/team/pre-sales.jpg",
+    "group": "existing-pages",
+    "sha256": "c1dfc4c9b41a4a8184346a9f6677de28e7cb7d6de3f83ff38f481cb818949f4a"
+  },
+  {
+    "previous": "/placeholders/about/team-3.svg",
+    "target": "/assets/images/team/post-sales.jpg",
+    "source": "assets/images/team/post-sales.jpg",
+    "group": "existing-pages",
+    "sha256": "4d44abb28d10e8bad3cdc499d90049cded81580cbddad10a0a14abba5030ac77"
+  },
+  {
+    "previous": "/placeholders/about/team-4.svg",
+    "target": "/assets/images/team/customer-support.jpg",
+    "source": "assets/images/team/customer-support.jpg",
+    "group": "existing-pages",
+    "sha256": "4dbbc9c7e289ad704bdeb49844cfd44af7d3d3f782fc7a337d2ccd83c4e310a5"
+  },
+  {
+    "previous": "/placeholders/solutions/network-security.svg",
+    "target": "/assets/images/services/network-security.png",
+    "source": "assets/images/services/network-security.png",
+    "group": "existing-pages",
+    "sha256": "10b3ae3c30e3eddf291420a176eca6f72a96ee4526fd39380c14246f32dd40d1"
+  },
+  {
+    "previous": "homepage solution 1 React icon",
+    "target": "/assets/images/icon/network-security.png",
+    "source": "assets/images/icon/network-security.png",
+    "group": "existing-pages",
+    "sha256": "42cd7be1bcf69cd7e1d44c65f7a5e4af3c137cc08b54250310e61231cba677ab"
+  },
+  {
+    "previous": "/placeholders/solutions/endpoint-security.svg",
+    "target": "/assets/images/services/endpoint-security.png",
+    "source": "assets/images/services/endpoint-security.png",
+    "group": "existing-pages",
+    "sha256": "0185eb9c030ce78f489d1c05377c3c44915f8de37af0770aea8b87a25a28e554"
+  },
+  {
+    "previous": "homepage solution 2 React icon",
+    "target": "/assets/images/icon/endpoint-security.png",
+    "source": "assets/images/icon/endpoint-security.png",
+    "group": "existing-pages",
+    "sha256": "b2d9140db60571e637c66d7f551393ea13239efa97fee116d04fde2487d9fd6f"
+  },
+  {
+    "previous": "/placeholders/solutions/cloud-security.svg",
+    "target": "/assets/images/services/server-security.png",
+    "source": "assets/images/services/server-security.png",
+    "group": "existing-pages",
+    "sha256": "059cda3f1c259abe853dbb621f0ff6e00e0321ae90df313b7c38dc44d0a91230"
+  },
+  {
+    "previous": "homepage solution 3 React icon",
+    "target": "/assets/images/icon/cloud-security.png",
+    "source": "assets/images/icon/cloud-security.png",
+    "group": "existing-pages",
+    "sha256": "9a1426cdb01f963f6cd42bec1637bfa61a31794382ef0d858e3f7b414d82f41e"
+  },
+  {
+    "previous": "/placeholders/solutions/identity-and-access-management.svg",
+    "target": "/assets/images/services/identity-and-access-management.png",
+    "source": "assets/images/services/identity-and-access-management.png",
+    "group": "existing-pages",
+    "sha256": "6704f9ea3bfa10a48f4b5a5e70bb3866143fed67f886c65951c62fcedee90a68"
+  },
+  {
+    "previous": "homepage solution 4 React icon",
+    "target": "/assets/images/icon/identity-and-access-management.png",
+    "source": "assets/images/icon/identity-and-access-management.png",
+    "group": "existing-pages",
+    "sha256": "faac2ccacfb1912dcf4be1a966e105e6039277fd51a018b7eed8d26d10372a5c"
+  },
+  {
+    "previous": "/placeholders/solutions/mobile-device-management.svg",
+    "target": "/assets/images/services/mobile-device-management.png",
+    "source": "assets/images/services/mobile-device-management.png",
+    "group": "existing-pages",
+    "sha256": "bfc5b31bc698af332427a045a7010a4660561e8da5569ba215db8d6ef2f63866"
+  },
+  {
+    "previous": "homepage solution 5 React icon",
+    "target": "/assets/images/icon/mobile-device-management.png",
+    "source": "assets/images/icon/mobile-device-management.png",
+    "group": "existing-pages",
+    "sha256": "57ac33784ff5dcab24ca804d06df0a5d661681bad034cf77870e9221425923db"
+  },
+  {
+    "previous": "/placeholders/solutions/dc-dr.svg",
+    "target": "/assets/images/services/ngfw.png",
+    "source": "assets/images/services/ngfw.png",
+    "group": "existing-pages",
+    "sha256": "bbb4ac3ca349fa7d0f27e69c146578d43cf93d08eb65ebf38416e66a7eb25cc7"
+  },
+  {
+    "previous": "homepage solution 6 React icon",
+    "target": "/assets/images/icon/dc-dr.png",
+    "source": "assets/images/icon/dc-dr.png",
+    "group": "existing-pages",
+    "sha256": "257901d71ff84ec00c6ed91736d092334572adf0b85bc6f9f892eb16a9bdcb1e"
+  },
+  {
+    "previous": "/placeholders/solutions/internet-of-things-iot.svg",
+    "target": "/assets/images/services/iot.png",
+    "source": "assets/images/services/iot.png",
+    "group": "existing-pages",
+    "sha256": "8571752b7e6433b081d23d10bce5da38739920c78b3d7e2711ed62d04df7c544"
+  },
+  {
+    "previous": "homepage solution 7 React icon",
+    "target": "/assets/images/icon/iot.png",
+    "source": "assets/images/icon/iot.png",
+    "group": "existing-pages",
+    "sha256": "5cd58d16f4b5ca795431ed886a8d42d5a62087d21bd27ee403f6ab7a8137b14f"
+  },
+  {
+    "previous": "/placeholders/solutions/vulnerability-assessment.svg",
+    "target": "/assets/images/services/vulnerability-assessment.png",
+    "source": "assets/images/services/vulnerability-assessment.png",
+    "group": "existing-pages",
+    "sha256": "fe3322c2c0ca10d230b8ef7e091cd81bf1f4c600c342e1af4d8d757241bace63"
+  },
+  {
+    "previous": "homepage solution 8 React icon",
+    "target": "/assets/images/icon/vulnerability-assessment.png",
+    "source": "assets/images/icon/vulnerability-assessment.png",
+    "group": "existing-pages",
+    "sha256": "6dfca53ab3623adadc452c5525835f43d8d01aa7622f827ca12931fa40f681d1"
+  },
+  {
+    "previous": "/placeholders/solutions/brower-web-security.svg",
+    "target": "/assets/images/services/web-security.png",
+    "source": "assets/images/services/web-security.png",
+    "group": "existing-pages",
+    "sha256": "f12ce0075eba040d8ef59b525b6825cf050d7866c0256e07a7b36763b22b7709"
+  },
+  {
+    "previous": "homepage solution 9 React icon",
+    "target": "/assets/images/icon/browser-security.png",
+    "source": "assets/images/icon/browser-security.png",
+    "group": "existing-pages",
+    "sha256": "4979788e005a13c85f85dc335b0334b516483e3228774ebf5d364ae961bc8355"
+  },
+  {
+    "previous": "/placeholders/solutions/sase.svg",
+    "target": "/assets/images/services/mobile-security.png",
+    "source": "assets/images/services/mobile-security.png",
+    "group": "existing-pages",
+    "sha256": "bb09ddf9841f01347d5d4a0684ddd218641cd6e2194fc8523bd1518063c7f326"
+  },
+  {
+    "previous": "homepage solution 10 React icon",
+    "target": "/assets/images/icon/sase.png",
+    "source": "assets/images/icon/sase.png",
+    "group": "existing-pages",
+    "sha256": "1111251371fcac1d0926f4af48e2e69bcbe959c2ef1941734e4f9fdd8084c32b"
+  },
+  {
+    "previous": "/placeholders/solutions/siem-soar-ueba.svg",
+    "target": "/assets/images/services/dataloss-prevention.png",
+    "source": "assets/images/services/dataloss-prevention.png",
+    "group": "existing-pages",
+    "sha256": "9c721261dcf42c4eab21b6117cd0b6dbb22ac2dfc4c0a1f691df3e369cb556a0"
+  },
+  {
+    "previous": "homepage solution 11 React icon",
+    "target": "/assets/images/icon/siem.png",
+    "source": "assets/images/icon/siem.png",
+    "group": "existing-pages",
+    "sha256": "0eb12766475958238643e91d23979cdfd0793afc3851b5b6a94eaaff39ec0f47"
+  },
+  {
+    "previous": "/placeholders/solutions/ai-ml-security.svg",
+    "target": "/assets/images/services/robotic-process-automation.png",
+    "source": "assets/images/services/robotic-process-automation.png",
+    "group": "existing-pages",
+    "sha256": "b8b8f898bce2a75be0dc44993a8627664c7d6ed80e7743fbbd616f8b8aad916f"
+  },
+  {
+    "previous": "homepage solution 12 React icon",
+    "target": "/assets/images/icon/ai.png",
+    "source": "assets/images/icon/ai.png",
+    "group": "existing-pages",
+    "sha256": "bec079b233e3f1e1a2ed04a50d20199966f821a28611bf9be552d9188ba328ea"
+  },
+  {
+    "previous": "/placeholders/solutions/email-security.svg",
+    "target": "/assets/images/services/mobile-security.png",
+    "source": "assets/images/services/mobile-security.png",
+    "group": "existing-pages",
+    "sha256": "bb09ddf9841f01347d5d4a0684ddd218641cd6e2194fc8523bd1518063c7f326"
+  },
+  {
+    "previous": "homepage solution 13 React icon",
+    "target": "/assets/images/icon/email-security.png",
+    "source": "assets/images/icon/email-security.png",
+    "group": "existing-pages",
+    "sha256": "cf438dfb5480bf853fe091fd7645125444903f70c1a7f4864f10542721f5a19c"
+  },
+  {
+    "previous": "/placeholders/solutions/ztna-ztsa.svg",
+    "target": "/assets/images/services/dataloss-prevention.png",
+    "source": "assets/images/services/dataloss-prevention.png",
+    "group": "existing-pages",
+    "sha256": "9c721261dcf42c4eab21b6117cd0b6dbb22ac2dfc4c0a1f691df3e369cb556a0"
+  },
+  {
+    "previous": "homepage solution 14 React icon",
+    "target": "/assets/images/icon/ztna-ztsa.png",
+    "source": "assets/images/icon/ztna-ztsa.png",
+    "group": "existing-pages",
+    "sha256": "7a24735ede7681450270eef2b65186434a7776fbf96de3ba0425fe297901f7b2"
+  },
+  {
+    "previous": "/placeholders/solutions/dlp.svg",
+    "target": "/assets/images/services/robotic-process-automation.png",
+    "source": "assets/images/services/robotic-process-automation.png",
+    "group": "existing-pages",
+    "sha256": "b8b8f898bce2a75be0dc44993a8627664c7d6ed80e7743fbbd616f8b8aad916f"
+  },
+  {
+    "previous": "homepage solution 15 React icon",
+    "target": "/assets/images/icon/dlp.png",
+    "source": "assets/images/icon/dlp.png",
+    "group": "existing-pages",
+    "sha256": "30bfe8cfc5444b80e30d24e25180d1ba23a212af0dcc3be425414d8df9ac5b77"
+  },
+  {
+    "previous": "/placeholders/partners/aws.svg",
+    "target": "/assets/images/partners/aws.png",
+    "source": "assets/images/partners/aws.png",
+    "group": "existing-pages",
+    "sha256": "4b2d52e31d0c31e18c63b5c8da113dc83bd91e9b125520232c8077aa1f0a8509"
+  },
+  {
+    "previous": "/placeholders/partners/azure.svg",
+    "target": "/assets/images/partners/azure.png",
+    "source": "assets/images/partners/azure.png",
+    "group": "existing-pages",
+    "sha256": "c4abb47f491f96f89d73a3b3a630d84503c9d9b5f7ee0631442ff89fec96a949"
+  },
+  {
+    "previous": "/placeholders/partners/barracuda.svg",
+    "target": "/assets/images/partners/barracuda.png",
+    "source": "assets/images/partners/barracuda.png",
+    "group": "existing-pages",
+    "sha256": "29b0394ad185bda95abdbb16b24db64d8d98c36c5ddb236281bd492140a754bf"
+  },
+  {
+    "previous": "/placeholders/partners/cato-networks.svg",
+    "target": "/assets/images/partners/cato-networks.png",
+    "source": "assets/images/partners/cato-networks.png",
+    "group": "existing-pages",
+    "sha256": "136fa14084250a07b0f610bc1fc098279d739d8a1cea3d2a1876235bb5981afd"
+  },
+  {
+    "previous": "/placeholders/partners/checkpoint.svg",
+    "target": "/assets/images/partners/checkpoint.png",
+    "source": "assets/images/partners/checkpoint.png",
+    "group": "existing-pages",
+    "sha256": "234da4ed3a011fb7325b2a56377716c7bf8685405b15a73b54ac8d88b1450de7"
+  },
+  {
+    "previous": "/placeholders/partners/cisco.svg",
+    "target": "/assets/images/partners/cisco.png",
+    "source": "assets/images/partners/cisco.png",
+    "group": "existing-pages",
+    "sha256": "8671c70dfb6368018cb0cdf7c25ebfff9168de54226e3eeabee5a1c8e42d9b46"
+  },
+  {
+    "previous": "/placeholders/partners/cloudflare.svg",
+    "target": "/assets/images/partners/cloudflare.png",
+    "source": "assets/images/partners/cloudflare.png",
+    "group": "existing-pages",
+    "sha256": "1c26fd06153ed5aaf274189b01a8345162004a1a7ba831813d11490ff97908df"
+  },
+  {
+    "previous": "/placeholders/partners/commvault.svg",
+    "target": "/assets/images/partners/commvault.png",
+    "source": "assets/images/partners/commvault.png",
+    "group": "existing-pages",
+    "sha256": "28f8c1f059c884e549b1d967c917b7ed9938b213f04f87a3f6b00754dfa2271d"
+  },
+  {
+    "previous": "/placeholders/partners/crowdstrike.svg",
+    "target": "/assets/images/partners/crowdstrike.png",
+    "source": "assets/images/partners/crowdstrike.png",
+    "group": "existing-pages",
+    "sha256": "155a7e1b53c9c459c43c54445ae61fcca212f65b7356c953dcff48515f1aa276"
+  },
+  {
+    "previous": "/placeholders/partners/data-resolve.svg",
+    "target": "/assets/images/partners/data-resolve.png",
+    "source": "assets/images/partners/data-resolve.png",
+    "group": "existing-pages",
+    "sha256": "81ce408258f9c479cd29984c01e13c810660d889d7be973a4689d2ae1c4f7957"
+  },
+  {
+    "previous": "/placeholders/partners/druva.svg",
+    "target": "/assets/images/partners/druva.png",
+    "source": "assets/images/partners/druva.png",
+    "group": "existing-pages",
+    "sha256": "c6eabd02b657be2ffbeb195570ba3ac9683a745408286806873340ef73242f4d"
+  },
+  {
+    "previous": "/placeholders/partners/everest-ims.svg",
+    "target": "/assets/images/partners/everest-ims.png",
+    "source": "assets/images/partners/everest-ims.png",
+    "group": "existing-pages",
+    "sha256": "25148871512db1def94701837ad8e32d2eb6287869731b6f3514f83c74269cbf"
+  },
+  {
+    "previous": "/placeholders/partners/exabeam.svg",
+    "target": "/assets/images/partners/exabeam.png",
+    "source": "assets/images/partners/exabeam.png",
+    "group": "existing-pages",
+    "sha256": "5b74f20d4b5974f283c573e7fa990a0804f32ca39213822665a912a2987695c0"
+  },
+  {
+    "previous": "/placeholders/partners/forcepoint.svg",
+    "target": "/assets/images/partners/forcepoint.png",
+    "source": "assets/images/partners/forcepoint.png",
+    "group": "existing-pages",
+    "sha256": "48567542a93cc3dd78d531cdbb4e147677710d5fd6975769b7b67859308a7cbd"
+  },
+  {
+    "previous": "/placeholders/partners/fortinet.svg",
+    "target": "/assets/images/partners/fortinet.png",
+    "source": "assets/images/partners/fortinet.png",
+    "group": "existing-pages",
+    "sha256": "4705c55ff693b7fc5ceb467ae548b52fc4a504d1fa99a6013c1ab0fb1a3f28e9"
+  },
+  {
+    "previous": "/placeholders/partners/google-cloud.svg",
+    "target": "/assets/images/partners/google-cloud.png",
+    "source": "assets/images/partners/google-cloud.png",
+    "group": "existing-pages",
+    "sha256": "9821fc2bd9018c0b214be7246d696792054e577279874afcb9180afad981df3d"
+  },
+  {
+    "previous": "/placeholders/partners/infoblox.svg",
+    "target": "/assets/images/partners/infoblox.png",
+    "source": "assets/images/partners/infoblox.png",
+    "group": "existing-pages",
+    "sha256": "b8c4d109ae791f54c9308c17aabb84218ddbca6c6a38ac5451dbb10b300df934"
+  },
+  {
+    "previous": "/placeholders/partners/kaspersky.svg",
+    "target": "/assets/images/partners/kaspersky.png",
+    "source": "assets/images/partners/kaspersky.png",
+    "group": "existing-pages",
+    "sha256": "e5e9660ef316dc477e638d99af3e7051ac6d39bcc00238697bfcfb1309875183"
+  },
+  {
+    "previous": "/placeholders/partners/manageengine.svg",
+    "target": "/assets/images/partners/manageengine.png",
+    "source": "assets/images/partners/manageengine.png",
+    "group": "existing-pages",
+    "sha256": "9f9cf2733f8e8b7432b5ed46c7deba6ae5b29c832fc5c6e15fd8f8dcfd10b839"
+  },
+  {
+    "previous": "/placeholders/partners/mimecast.svg",
+    "target": "/assets/images/partners/mimecast.png",
+    "source": "assets/images/partners/mimecast.png",
+    "group": "existing-pages",
+    "sha256": "e1e191e734ca2de166830d1e8cc08fe120b6b687b6b2b59c957b4ce3b7346146"
+  },
+  {
+    "previous": "/placeholders/partners/motadata.svg",
+    "target": "/assets/images/partners/motadata.png",
+    "source": "assets/images/partners/motadata.png",
+    "group": "existing-pages",
+    "sha256": "cddc524a6e6ccfbaa924af88375c91a58e6eddfcf8c60926068c9d5d368366b2"
+  },
+  {
+    "previous": "/placeholders/partners/netskope.svg",
+    "target": "/assets/images/partners/netskope.png",
+    "source": "assets/images/partners/netskope.png",
+    "group": "existing-pages",
+    "sha256": "870252fced1200bf63ef5a035233c07aaec0a86c72ce1ad730d0ba72a7fce19f"
+  },
+  {
+    "previous": "/placeholders/partners/paloalto.svg",
+    "target": "/assets/images/partners/paloalto.png",
+    "source": "assets/images/partners/paloalto.png",
+    "group": "existing-pages",
+    "sha256": "e35e0f89a7ab7b35fee18df33b17fd7e305774a5740d744c973a238c2b547671"
+  },
+  {
+    "previous": "/placeholders/partners/proofpoint.svg",
+    "target": "/assets/images/partners/proofpoint.png",
+    "source": "assets/images/partners/proofpoint.png",
+    "group": "existing-pages",
+    "sha256": "897772903edc140bf9eaae0c4afcc8352160bcfbc2b5efabcdfb6ddf1ab040bf"
+  },
+  {
+    "previous": "/placeholders/partners/qradar.svg",
+    "target": "/assets/images/partners/qradar.png",
+    "source": "assets/images/partners/qradar.png",
+    "group": "existing-pages",
+    "sha256": "270b240d9f40fdd1ae56458085a140d31a4052c273df1b5bd2abe04d5d158fc7"
+  },
+  {
+    "previous": "/placeholders/partners/rubrik.svg",
+    "target": "/assets/images/partners/rubrik.png",
+    "source": "assets/images/partners/rubrik.png",
+    "group": "existing-pages",
+    "sha256": "ac10d92d53304074746c301061e3fc4d9e46262358660be0dff42ee0ec864b4b"
+  },
+  {
+    "previous": "/placeholders/partners/seceon.svg",
+    "target": "/assets/images/partners/seceon.png",
+    "source": "assets/images/partners/seceon.png",
+    "group": "existing-pages",
+    "sha256": "adae5deb4df84dcac9d525eb63d7472e903d001b8ad0239fc00a50bdafc40cdf"
+  },
+  {
+    "previous": "/placeholders/partners/sentinelone.svg",
+    "target": "/assets/images/partners/sentinelone.png",
+    "source": "assets/images/partners/sentinelone.png",
+    "group": "existing-pages",
+    "sha256": "de62028ca68e028367f1047c8921b30efd624645ad1d9e4a0d092aefa5b68fe9"
+  },
+  {
+    "previous": "/placeholders/partners/sophos.svg",
+    "target": "/assets/images/partners/sophos.png",
+    "source": "assets/images/partners/sophos.png",
+    "group": "existing-pages",
+    "sha256": "db3ec47422c9e0887353e63510e92f2471ede2ef72cb1e3e41cfdc2700fdc6b5"
+  },
+  {
+    "previous": "/placeholders/partners/soti.svg",
+    "target": "/assets/images/partners/soti.png",
+    "source": "assets/images/partners/soti.png",
+    "group": "existing-pages",
+    "sha256": "12764b8b9f75c2b976539ff1fd932d1c392c64974a166543810213c6c50ec86d"
+  },
+  {
+    "previous": "/placeholders/partners/splunk.svg",
+    "target": "/assets/images/partners/splunk.png",
+    "source": "assets/images/partners/splunk.png",
+    "group": "existing-pages",
+    "sha256": "2452d20578014158bcf395ccd4a4a02669b5ca41d08c94b480a29c1924d6d9ea"
+  },
+  {
+    "previous": "/placeholders/partners/tenable.svg",
+    "target": "/assets/images/partners/tenable.png",
+    "source": "assets/images/partners/tenable.png",
+    "group": "existing-pages",
+    "sha256": "e4831f4321a3806792c35193732dab528c2a991781c9e0d4d658ab4fcf0cf620"
+  },
+  {
+    "previous": "/placeholders/partners/trellix.svg",
+    "target": "/assets/images/partners/trellix.png",
+    "source": "assets/images/partners/trellix.png",
+    "group": "existing-pages",
+    "sha256": "3b76cd4ff3c68612a8a5867d3aa233f5bb1f68be8cc5d134802064445fc43763"
+  },
+  {
+    "previous": "/placeholders/partners/veeam.svg",
+    "target": "/assets/images/partners/veeam.png",
+    "source": "assets/images/partners/veeam.png",
+    "group": "existing-pages",
+    "sha256": "0d1e3b4d3f85bb817c76fe2b62ecad5986e28ad9bfe9bb2a09b7e40f6c5995ce"
+  },
+  {
+    "previous": "/placeholders/partners/zscaler.svg",
+    "target": "/assets/images/partners/zscaler.png",
+    "source": "assets/images/partners/zscaler.png",
+    "group": "existing-pages",
+    "sha256": "c90ab7d5675e72b3714a2c180eb2ce846bc755418145fb9c05282cd40491e6eb"
+  },
+  {
+    "previous": "About mission React icon",
+    "target": "/assets/images/icon/mission.png",
+    "source": "assets/images/icon/mission.png",
+    "group": "existing-pages",
+    "sha256": "fa1d257059cb4249d53e58403b2c7eaa224aa3ef77b0abfc9708e28b1d80c1a7"
+  },
+  {
+    "previous": "About mission hover React icon",
+    "target": "/assets/images/icon/mission1.png",
+    "source": "assets/images/icon/mission1.png",
+    "group": "existing-pages",
+    "sha256": "670f910c50d25dd54d19aef50b5fbde0ede77b57a78c39b642158e9e041cb1a9"
+  },
+  {
+    "previous": "About vision React icon",
+    "target": "/assets/images/icon/vision.png",
+    "source": "assets/images/icon/vision.png",
+    "group": "existing-pages",
+    "sha256": "646293e9ef095e671d00d7eec4678605aa2e5566fea67f243adbe43dd0ad2dd9"
+  },
+  {
+    "previous": "About vision hover React icon",
+    "target": "/assets/images/icon/vision1.png",
+    "source": "assets/images/icon/vision1.png",
+    "group": "existing-pages",
+    "sha256": "e3f5008c7796dbfd6e1fd2343db6201c77b53e366a676f476548dc6ca22870c1"
+  },
+  {
+    "previous": "About values React icon",
+    "target": "/assets/images/icon/values.png",
+    "source": "assets/images/icon/values.png",
+    "group": "existing-pages",
+    "sha256": "8ae22dee412e31c2f3c179df299804507a70bbb9a1aa298f67e614d693d42871"
+  },
+  {
+    "previous": "About values hover React icon",
+    "target": "/assets/images/icon/values1.png",
+    "source": "assets/images/icon/values1.png",
+    "group": "existing-pages",
+    "sha256": "cebc6504d1a71fa0657de492ea2f27fbd1f914c04f1737dcbcd3cf37d373bcf6"
+  },
+  {
+    "previous": "social linkedin light React icon",
+    "target": "/assets/images/icon/linkedin.png",
+    "source": "assets/images/icon/linkedin.png",
+    "group": "existing-pages",
+    "sha256": "1dbd2f1ff5806e7f3179b8aafbb1ae38399970292f358c5d5142d4f69d30d10f"
+  },
+  {
+    "previous": "social linkedin dark React icon",
+    "target": "/assets/images/icon/linkedin1.png",
+    "source": "assets/images/icon/linkedin1.png",
+    "group": "existing-pages",
+    "sha256": "19a5e8acd37d28779abe3f6c0911326b42e04fbad2553b319e008a41edd6f8a7"
+  },
+  {
+    "previous": "social twitter light React icon",
+    "target": "/assets/images/icon/twitter.png",
+    "source": "assets/images/icon/twitter.png",
+    "group": "existing-pages",
+    "sha256": "cfb50962ab8233cea0e38a52afad1c95bf3dc0f90fa5007efc6b3edfe6784ec4"
+  },
+  {
+    "previous": "social twitter dark React icon",
+    "target": "/assets/images/icon/twitter1.png",
+    "source": "assets/images/icon/twitter1.png",
+    "group": "existing-pages",
+    "sha256": "e98d8ebd3a3930258a9c983cba7726cbd5b8964ea58f4d044f1e6352019703f2"
+  },
+  {
+    "previous": "social facebook light React icon",
+    "target": "/assets/images/icon/facebook.png",
+    "source": "assets/images/icon/facebook.png",
+    "group": "existing-pages",
+    "sha256": "886ad222c8398c2f48a56e7d932dd23cba6fc92df6e29dddf8b35b93bc827547"
+  },
+  {
+    "previous": "social facebook dark React icon",
+    "target": "/assets/images/icon/facebook1.png",
+    "source": "assets/images/icon/facebook1.png",
+    "group": "existing-pages",
+    "sha256": "1c15beb3dd30266c39562eb7c21fc59abaca146ae85d37c46c5a3667266f60e6"
+  },
+  {
+    "previous": "WhatsApp React icon",
+    "target": "/assets/images/icon/whatsapp.png",
+    "source": "assets/images/icon/whatsapp.png",
+    "group": "existing-pages",
+    "sha256": "92dbd9610c5bf463746836b0d71372422e54cf121e95581afb34622662acc024"
+  },
+  {
+    "previous": "/images/contact-banner.jpg",
+    "target": "/assets/images/backgrounds/contact-banner.jpg",
+    "source": "assets/images/backgrounds/contact-banner.jpg",
+    "group": "existing-pages",
+    "sha256": "7ed89b9893c1daa491440056fac69696a31e924b67c8851a91375c7eb896e3de"
+  },
+  {
+    "previous": "/images/contact-footer-map.png",
+    "target": "/assets/images/shapes/site-footer-shape-1.png",
+    "source": "assets/images/shapes/site-footer-shape-1.png",
+    "group": "existing-pages",
+    "sha256": "b88cab897005e2379b408bb558bd7e60b28a37caa3f357617b0dce9bd7667b99"
+  },
+  {
+    "previous": "/images/industries/banner.jpg",
+    "target": "/assets/images/backgrounds/industry-new-banner.jpg",
+    "source": "assets/images/backgrounds/industry-new-banner.jpg",
+    "group": "existing-pages",
+    "sha256": "5eb413c00b708720b892b0e8bfb7671ade45be9a5f1409b3b62f6e6f51ba5952"
+  },
+  {
+    "previous": "/images/industries/background.jpg",
+    "target": "/assets/images/backgrounds/two-section-bg.jpg",
+    "source": "assets/images/backgrounds/two-section-bg.jpg",
+    "group": "existing-pages",
+    "sha256": "e31a3c16efb018587c91c0789690336c60685c92f734edef23b775303deec6bb"
+  },
+  {
+    "previous": "/images/industries/icons/bfsi.png",
+    "target": "/assets/images/icon/bfsi.png",
+    "source": "assets/images/icon/bfsi.png",
+    "group": "existing-pages",
+    "sha256": "8842ad158fb0c4e853f60eb155f23b65c2f588919cfffa9129309e28c2a6ce53"
+  },
+  {
+    "previous": "/images/industries/icons/manufacturing.png",
+    "target": "/assets/images/icon/manufacturing.png",
+    "source": "assets/images/icon/manufacturing.png",
+    "group": "existing-pages",
+    "sha256": "e0ee08df9aae0d6b04242e958e69f90101c2c8bd8485fc1acdece1dd216c2968"
+  },
+  {
+    "previous": "/images/industries/icons/healthcare.png",
+    "target": "/assets/images/icon/healthcare.png",
+    "source": "assets/images/icon/healthcare.png",
+    "group": "existing-pages",
+    "sha256": "73f07358bc1bfe44dafec4e9619de14c0de46547ccd60eb046e0b6872144b793"
+  },
+  {
+    "previous": "/images/industries/icons/pharmaceutical.png",
+    "target": "/assets/images/icon/pharmaceutical.png",
+    "source": "assets/images/icon/pharmaceutical.png",
+    "group": "existing-pages",
+    "sha256": "12185454f967291fc8f06ee2fc90318c1e3a107cf2b3dcdca4b856cf3b98001f"
+  },
+  {
+    "previous": "/images/industries/icons/education.png",
+    "target": "/assets/images/icon/education.png",
+    "source": "assets/images/icon/education.png",
+    "group": "existing-pages",
+    "sha256": "514b5e52dedb2340396ae512f0c8ee860a5b4b0100c07926a5c71d0adcca0257"
+  },
+  {
+    "previous": "/images/industries/icons/government.png",
+    "target": "/assets/images/icon/government.png",
+    "source": "assets/images/icon/government.png",
+    "group": "existing-pages",
+    "sha256": "b6f0b6355cf8b9918d012860919891b752f8ae964437defe598e37a985b2dd0a"
+  },
+  {
+    "previous": "/images/industries/icons/media.png",
+    "target": "/assets/images/icon/media.png",
+    "source": "assets/images/icon/media.png",
+    "group": "existing-pages",
+    "sha256": "ead6d46f3080549c1e5f0137d33abf16a95f040d313cc7775091bab8c8015d28"
+  },
+  {
+    "previous": "/images/industries/icons/energy.png",
+    "target": "/assets/images/icon/energy.png",
+    "source": "assets/images/icon/energy.png",
+    "group": "existing-pages",
+    "sha256": "ec0a977522aa12af6e4db6f6c6ee3064149123e1f0f462afa134dde19640b69f"
+  },
+  {
+    "previous": "/images/industries/icons/telecom.png",
+    "target": "/assets/images/icon/telecom.png",
+    "source": "assets/images/icon/telecom.png",
+    "group": "existing-pages",
+    "sha256": "36f6c28fc6468c2c5794121d34d2714b01b3da74248d16dda18d5895b65c3df5"
+  },
+  {
+    "previous": "/images/industries/icons/mining.png",
+    "target": "/assets/images/icon/mining.png",
+    "source": "assets/images/icon/mining.png",
+    "group": "existing-pages",
+    "sha256": "987894e6a9876d71f6c70c6b5dd5a4d74391bcf11b318c511807565bbf38e343"
+  },
+  {
+    "previous": "/images/industries/icons/it.png",
+    "target": "/assets/images/icon/it.png",
+    "source": "assets/images/icon/it.png",
+    "group": "existing-pages",
+    "sha256": "017309e410368e0155c5de442614d84f597e326a2fa5154000fa902b1d4bf168"
+  },
+  {
+    "previous": "/images/industries/icons/science.png",
+    "target": "/assets/images/icon/science.png",
+    "source": "assets/images/icon/science.png",
+    "group": "existing-pages",
+    "sha256": "d6c279046fba4d3979e495aa54ab3de7e8b5500a753865121f1574fdcc12a6ec"
+  },
+  {
+    "previous": "/images/industries/icons/automobile.png",
+    "target": "/assets/images/icon/automobile.png",
+    "source": "assets/images/icon/automobile.png",
+    "group": "existing-pages",
+    "sha256": "92ffc77b53f22ef39339260a184eeb28673e27fb512f8e9bae690c5da121f5e9"
+  },
+  {
+    "previous": "/images/industries/icons/hospitality.png",
+    "target": "/assets/images/icon/hospitality.png",
+    "source": "assets/images/icon/hospitality.png",
+    "group": "existing-pages",
+    "sha256": "7dcc8bfe658e4e9808bbdd57f632e6048506d2947ae4698e5ac8c8bec052849b"
+  },
+  {
+    "previous": "/images/industries/icons/ites.png",
+    "target": "/assets/images/icon/ites.png",
+    "source": "assets/images/icon/ites.png",
+    "group": "existing-pages",
+    "sha256": "c6a9df131d2daaa3d3bd47c7f788b4e871fd2b7c86a438d56afa2d527ad73abb"
+  },
+  {
+    "previous": "/images/industries/icons/bpm.png",
+    "target": "/assets/images/icon/bpm.png",
+    "source": "assets/images/icon/bpm.png",
+    "group": "existing-pages",
+    "sha256": "5e61b844b964842960357f2c941371dcfddd7dc5bebf732bf145179d1745fc3d"
+  }
+]

@@ -2,13 +2,14 @@ export const navigation = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
   { label: "Industries", href: "/industries" },
-  { label: "Technology Solutions", href: "/#services" },
-  { label: "Services", href: "/#service-offerings" },
+  { label: "Technology Solutions", href: "/solutions" },
+  { label: "Services", href: "/services" },
   {
     label: "Resources",
     children: [
       { label: "Corporate Profile", href: "/downloads/corporate-profile.pdf" },
       { label: "Media", href: "/media" },
+      { label: "Technology Partners", href: "/technology-partners" },
     ],
   },
   { label: "Career", href: "/career" },
@@ -28,13 +29,16 @@ export const socialLinks = [
   { name: "Facebook", icon: "facebook", href: "https://www.facebook.com/MacawsInfotech/" },
 ] as const;
 
-// Replace these paths as the final assets become available.
+// Original filenames and paths verified against the legacy PHP sources.
 export const assets = {
-  logo: "/placeholders/logo.svg",
-  heroSlides: ["/placeholders/hero-1.svg", "/placeholders/hero-2.svg", "/placeholders/hero-3.svg"],
-  video: "/videos/placeholder.webm",
-  videoPoster: "/placeholders/video.svg",
-  featureBanner: "/placeholders/feature.svg",
-  serviceDiagram: "/placeholders/services.svg",
-  partnerDirectory: "/placeholders/partners",
+  logo: "/assets/images/resources/logo-1.png",
+  mobileLogo: "/assets/images/resources/logo-2.png",
+  heroSlides: [null, "/videos/slider1.jpg", "/videos/slider2.jpg"],
+  heroVideo: "/videos/Macaw1.mp4",
+  video: "/assets/videos/corporate-video.mp4",
+  videoPoster: "/assets/images/resources/corporate-video.jpg",
+  featureBanner: "/assets/images/resources/why-choose-us.jpg",
+  serviceDiagram: "/assets/images/resources/welcome-one-img-1.png",
+  serviceDiagramFull: "/assets/images/resources/welcome-one-img-2.png",
+  partnerDirectory: "/assets/images/partners",
 };

@@ -1,0 +1,322 @@
+{
+  "assets/images/backgrounds/page-header-bg.jpg": {
+    "placeholder": "/placeholders/remaining/backgrounds/page-header-bg.svg",
+    "width": 1080,
+    "height": 477
+  },
+  "assets/images/services/endpoint-security.png": {
+    "placeholder": "/placeholders/remaining/services/endpoint-security.svg",
+    "width": 810,
+    "height": 668
+  },
+  "assets/images/icon/network-security.png": {
+    "placeholder": "/placeholders/remaining/icon/network-security.svg",
+    "width": 90,
+    "height": 90
+  },
+  "assets/images/services/network-security.png": {
+    "placeholder": "/placeholders/remaining/services/network-security.svg",
+    "width": 810,
+    "height": 540
+  },
+  "assets/images/icon/endpoint-security.png": {
+    "placeholder": "/placeholders/remaining/icon/endpoint-security.svg",
+    "width": 90,
+    "height": 90
+  },
+  "assets/images/services/server-security.png": {
+    "placeholder": "/placeholders/remaining/services/server-security.svg",
+    "width": 923,
+    "height": 530
+  },
+  "assets/images/icon/server-security.png": {
+    "placeholder": "/placeholders/remaining/icon/server-security.svg",
+    "width": 90,
+    "height": 90
+  },
+  "assets/images/backgrounds/two-section-bg.jpg": {
+    "placeholder": "/placeholders/remaining/backgrounds/two-section-bg.svg",
+    "width": 1920,
+    "height": 940
+  },
+  "assets/images/services/email-security.png": {
+    "placeholder": "/placeholders/remaining/services/email-security.svg",
+    "width": 810,
+    "height": 540
+  },
+  "assets/images/icon/email-security.png": {
+    "placeholder": "/placeholders/remaining/icon/email-security.svg",
+    "width": 90,
+    "height": 90
+  },
+  "assets/images/services/web-security.png": {
+    "placeholder": "/placeholders/remaining/services/web-security.svg",
+    "width": 810,
+    "height": 565
+  },
+  "assets/images/icon/web-security.png": {
+    "placeholder": "/placeholders/remaining/icon/web-security.svg",
+    "width": 90,
+    "height": 90
+  },
+  "assets/images/services/ngfw.png": {
+    "placeholder": "/placeholders/remaining/services/ngfw.svg",
+    "width": 740,
+    "height": 541
+  },
+  "assets/images/icon/ngfw.png": {
+    "placeholder": "/placeholders/remaining/icon/ngfw.svg",
+    "width": 90,
+    "height": 90
+  },
+  "assets/images/services/mobile-security.png": {
+    "placeholder": "/placeholders/remaining/services/mobile-security.svg",
+    "width": 810,
+    "height": 635
+  },
+  "assets/images/icon/mobile-security.png": {
+    "placeholder": "/placeholders/remaining/icon/mobile-security.svg",
+    "width": 90,
+    "height": 90
+  },
+  "assets/images/services/dataloss-prevention.png": {
+    "placeholder": "/placeholders/remaining/services/dataloss-prevention.svg",
+    "width": 810,
+    "height": 645
+  },
+  "assets/images/icon/dataloss-prevention.png": {
+    "placeholder": "/placeholders/remaining/icon/dataloss-prevention.svg",
+    "width": 90,
+    "height": 90
+  },
+  "assets/images/services/robotic-process-automation.png": {
+    "placeholder": "/placeholders/remaining/services/robotic-process-automation.svg",
+    "width": 810,
+    "height": 728
+  },
+  "assets/images/icon/robotic-process-automation.png": {
+    "placeholder": "/placeholders/remaining/icon/robotic-process-automation.svg",
+    "width": 90,
+    "height": 90
+  },
+  "assets/images/resources/welcome-one-img-1.jpg": {
+    "placeholder": "/placeholders/remaining/resources/welcome-one-img-1.jpg.svg",
+    "width": 1080,
+    "height": 608
+  },
+  "assets/images/resources/welcome-one-img-1.png": {
+    "placeholder": "/placeholders/remaining/resources/welcome-one-img-1.png.svg",
+    "width": 1080,
+    "height": 608
+  },
+  "assets/images/backgrounds/media-banner.jpg": {
+    "placeholder": "/placeholders/remaining/backgrounds/media-banner.svg",
+    "width": 1080,
+    "height": 643
+  },
+  "assets/images/gallery/gallery-img-1-1.jpg": {
+    "placeholder": "/placeholders/remaining/gallery/gallery-img-1-1.svg",
+    "width": 555,
+    "height": 600
+  },
+  "assets/images/gallery/gallery-img-1-2.jpg": {
+    "placeholder": "/placeholders/remaining/gallery/gallery-img-1-2.svg",
+    "width": 555,
+    "height": 600
+  },
+  "assets/images/gallery/gallery-img-1-3.jpg": {
+    "placeholder": "/placeholders/remaining/gallery/gallery-img-1-3.svg",
+    "width": 555,
+    "height": 600
+  },
+  "assets/images/backgrounds/career-new-banner.jpg": {
+    "placeholder": "/placeholders/remaining/backgrounds/career-new-banner.svg",
+    "width": 1080,
+    "height": 500
+  },
+  "assets/images/backgrounds/career-banner.jpg": {
+    "placeholder": "/placeholders/remaining/backgrounds/career-banner.svg",
+    "width": 1080,
+    "height": 388
+  },
+  "assets/images/backgrounds/industry-banner.jpg": {
+    "placeholder": "/placeholders/remaining/backgrounds/industry-banner.svg",
+    "width": 1080,
+    "height": 720
+  },
+  "assets/images/partners/aws.png": {
+    "placeholder": "/placeholders/remaining/partners/aws.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/azure.png": {
+    "placeholder": "/placeholders/remaining/partners/azure.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/barracuda.png": {
+    "placeholder": "/placeholders/remaining/partners/barracuda.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/cato-networks.png": {
+    "placeholder": "/placeholders/remaining/partners/cato-networks.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/checkpoint.png": {
+    "placeholder": "/placeholders/remaining/partners/checkpoint.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/cisco.png": {
+    "placeholder": "/placeholders/remaining/partners/cisco.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/cloudflare.png": {
+    "placeholder": "/placeholders/remaining/partners/cloudflare.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/commvault.png": {
+    "placeholder": "/placeholders/remaining/partners/commvault.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/crowdstrike.png": {
+    "placeholder": "/placeholders/remaining/partners/crowdstrike.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/data-resolve.png": {
+    "placeholder": "/placeholders/remaining/partners/data-resolve.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/druva.png": {
+    "placeholder": "/placeholders/remaining/partners/druva.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/everest-ims.png": {
+    "placeholder": "/placeholders/remaining/partners/everest-ims.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/exabeam.png": {
+    "placeholder": "/placeholders/remaining/partners/exabeam.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/forcepoint.png": {
+    "placeholder": "/placeholders/remaining/partners/forcepoint.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/fortinet.png": {
+    "placeholder": "/placeholders/remaining/partners/fortinet.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/google-cloud.png": {
+    "placeholder": "/placeholders/remaining/partners/google-cloud.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/infoblox.png": {
+    "placeholder": "/placeholders/remaining/partners/infoblox.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/kaspersky.png": {
+    "placeholder": "/placeholders/remaining/partners/kaspersky.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/manageengine.png": {
+    "placeholder": "/placeholders/remaining/partners/manageengine.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/mimecast.png": {
+    "placeholder": "/placeholders/remaining/partners/mimecast.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/motadata.png": {
+    "placeholder": "/placeholders/remaining/partners/motadata.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/netskope.png": {
+    "placeholder": "/placeholders/remaining/partners/netskope.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/paloalto.png": {
+    "placeholder": "/placeholders/remaining/partners/paloalto.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/proofpoint.png": {
+    "placeholder": "/placeholders/remaining/partners/proofpoint.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/qradar.png": {
+    "placeholder": "/placeholders/remaining/partners/qradar.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/rubrik.png": {
+    "placeholder": "/placeholders/remaining/partners/rubrik.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/seceon.png": {
+    "placeholder": "/placeholders/remaining/partners/seceon.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/sentinelone.png": {
+    "placeholder": "/placeholders/remaining/partners/sentinelone.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/sophos.png": {
+    "placeholder": "/placeholders/remaining/partners/sophos.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/soti.png": {
+    "placeholder": "/placeholders/remaining/partners/soti.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/splunk.png": {
+    "placeholder": "/placeholders/remaining/partners/splunk.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/tenable.png": {
+    "placeholder": "/placeholders/remaining/partners/tenable.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/trellix.png": {
+    "placeholder": "/placeholders/remaining/partners/trellix.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/veeam.png": {
+    "placeholder": "/placeholders/remaining/partners/veeam.svg",
+    "width": 125,
+    "height": 50
+  },
+  "assets/images/partners/zscaler.png": {
+    "placeholder": "/placeholders/remaining/partners/zscaler.svg",
+    "width": 125,
+    "height": 50
+  }
+}

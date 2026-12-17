@@ -14,18 +14,9 @@
   background: rgb(80 80 80 / 74%);
 }
 
-:global(body):has(.page) > :global(.site-footer) {
-  background-image:
-    url("/images/contact-footer-map.png"),
-    linear-gradient(to top, #612828 40%, #cf1f1f 100%);
-  background-position: top center;
-  background-size: 1323px 586px, auto;
-  background-repeat: no-repeat;
-}
-
 .hero {
   padding: 169px 0 166px;
-  background: var(--red) url("/images/industries/banner.jpg") center / cover no-repeat;
+  background: var(--red) url("/assets/images/backgrounds/industry-new-banner.jpg") center / cover no-repeat;
   background-blend-mode: multiply;
   color: white;
 }
@@ -87,7 +78,7 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: url("/images/industries/background.jpg") center / cover no-repeat;
+  background: url("/assets/images/backgrounds/two-section-bg.jpg") center / cover no-repeat;
   opacity: .25;
 }
 

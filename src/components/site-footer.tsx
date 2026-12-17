@@ -13,8 +13,8 @@ export function SiteFooter() {
       </div>
       <div><h2>Quick Links</h2><ul className="footer-links">
         <li><Link href="/industries">Industries</Link></li>
-        <li><Link href="/#services">Technology Solutions</Link></li>
-        <li><Link href="/#service-offerings">Services</Link></li>
+        <li><Link href="/solutions">Technology Solutions</Link></li>
+        <li><Link href="/services">Services</Link></li>
         <li><Link href="/career">Career</Link></li>
         <li><Link href="/media">Media</Link></li>
       </ul></div>

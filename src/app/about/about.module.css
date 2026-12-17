@@ -14,18 +14,9 @@
   background: rgb(80 80 80 / 74%);
 }
 
-:global(body):has(.page) > :global(.site-footer) {
-  background-image:
-    url("/images/contact-footer-map.png"),
-    linear-gradient(to top, #612828 40%, #cf1f1f 100%);
-  background-position: top center;
-  background-size: 1323px 586px, auto;
-  background-repeat: no-repeat;
-}
-
 .hero {
   padding: 169px 0 166px;
-  background: var(--red) url("/placeholders/about/banner.svg") center / cover no-repeat;
+  background: var(--red) url("/assets/images/backgrounds/about-banner.jpg") center / cover no-repeat;
   background-blend-mode: multiply;
   color: white;
 }
@@ -156,7 +147,11 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: url("/placeholders/about/principles.svg") center / cover no-repeat;
+  background: url("/assets/images/backgrounds/about-background-1920.webp") center / cover no-repeat;
+  background-image: image-set(
+    url("/assets/images/backgrounds/about-background-1920.webp") 1x,
+    url("/assets/images/backgrounds/about-background-3840.webp") 2x
+  );
   opacity: .4;
 }
 
@@ -225,6 +220,11 @@
   color: var(--red);
   background: white;
 }
+
+.principleIcon img { grid-area: 1 / 1; }
+.principleHover { visibility: hidden; }
+.principleCard:hover .principlePrimary { visibility: hidden; }
+.principleCard:hover .principleHover { visibility: visible; }
 
 .principleCard h3 {
   margin-bottom: 8px;

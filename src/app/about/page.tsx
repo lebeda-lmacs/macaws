@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { FaRegGem } from "react-icons/fa6";
-import { FiEye, FiTarget } from "react-icons/fi";
 import { ImQuotesRight } from "react-icons/im";
 import { Icon } from "@/components/icon";
 import { Reveal } from "@/components/reveal";
@@ -13,7 +11,7 @@ export const metadata: Metadata = {
   title: "Macaws Infotech || About",
 };
 
-const principleIcons = [FiTarget, FiEye, FaRegGem];
+const principleIcons = ["mission", "vision", "values"];
 
 export default function AboutPage() {
   return (
@@ -51,7 +49,7 @@ export default function AboutPage() {
           </div>
           <Reveal direction="right" className={styles.storyImage}>
             <div className={styles.imageFrame}>
-              <Image src="/placeholders/about/story.svg" alt="The Macaws Story — image placeholder" width={425} height={500} sizes="(max-width: 991px) 100vw, 45vw" />
+              <Image src="/assets/images/resources/about.jpg" alt="The Macaws Story" width={425} height={500} sizes="(max-width: 991px) 100vw, 45vw" />
             </div>
           </Reveal>
         </div>
@@ -65,12 +63,13 @@ export default function AboutPage() {
           </div>
           <div className={styles.principlesGrid}>
             {content.principles.cards.map((card, index) => {
-              const PrincipleIcon = principleIcons[index];
+              const principleIcon = principleIcons[index];
               return (
                 <Reveal key={card.title} direction={index === 0 ? "left" : index === 2 ? "right" : "up"}>
                   <article className={styles.principleCard}>
                     <span className={styles.principleIcon}>
-                      <PrincipleIcon size={35} aria-hidden="true" focusable="false" />
+                      <Image className={styles.principlePrimary} src={`/assets/images/icon/${principleIcon}.png`} alt="" width={35} height={35} />
+                      <Image className={styles.principleHover} src={`/assets/images/icon/${principleIcon}1.png`} alt="" width={35} height={35} />
                     </span>
                     <div>
                       <h3>{card.title}</h3>
@@ -98,7 +97,7 @@ export default function AboutPage() {
             </div>
             <article className={styles.founderSlide} aria-roledescription="slide" aria-label="1 of 1">
               <div className={styles.founderPortrait}>
-                <Image src="/placeholders/about/founder.svg" alt="Manasi Saha — portrait placeholder" width={222} height={240} />
+                <Image src="/assets/images/testimonial/testimonial-1-1.jpg" alt="Manasi Saha" width={222} height={240} />
               </div>
               <div className={styles.founderMessage}>
                 <ImQuotesRight className={styles.quote} size={52} aria-hidden="true" focusable="false" />
@@ -135,7 +134,7 @@ export default function AboutPage() {
               <Reveal key={card.title}>
                 <article className={styles.teamCard}>
                   <div className={styles.imageFrame}>
-                    <Image src={card.image} alt={`${card.title} — image placeholder`} width={600} height={438} sizes="(max-width: 991px) 100vw, 50vw" />
+                    <Image src={card.image} alt={`${card.title}`} width={600} height={438} sizes="(max-width: 991px) 100vw, 50vw" />
                   </div>
                   <div className={`${styles.teamCardContent} ${index < 2 ? styles.firstRowContent : ""}`}>
                     <h3>{card.title}</h3>

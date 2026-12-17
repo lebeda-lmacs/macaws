@@ -58,7 +58,7 @@ export const aboutContent = {
     "cards": [
       {
         "title": "Solution Consulting Team",
-        "image": "/placeholders/about/team-1.svg",
+        "image": "/assets/images/team/solution-consulting.jpg",
         "items": [
           {
             "label": "Personalized Consultations:",
@@ -84,7 +84,7 @@ export const aboutContent = {
       },
       {
         "title": "Pre-Sales Team",
-        "image": "/placeholders/about/team-2.svg",
+        "image": "/assets/images/team/pre-sales.jpg",
         "items": [
           {
             "label": "Technical Presentations:",
@@ -110,7 +110,7 @@ export const aboutContent = {
       },
       {
         "title": "Post-Sales Team",
-        "image": "/placeholders/about/team-3.svg",
+        "image": "/assets/images/team/post-sales.jpg",
         "items": [
           {
             "label": "Implementation Support:",
@@ -136,7 +136,7 @@ export const aboutContent = {
       },
       {
         "title": "Customer Support Team",
-        "image": "/placeholders/about/team-4.svg",
+        "image": "/assets/images/team/customer-support.jpg",
         "items": [
           {
             "label": "24/7 Support:",

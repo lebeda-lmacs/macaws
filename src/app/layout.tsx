@@ -8,7 +8,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Macaws Infotech || Homepage",
-  icons: { icon: "/icons/favicon.png" },
+  icons: { icon: "/assets/images/favicons/favicon.png", apple: "/assets/images/favicons/apple-touch-icon.png" },
 };
 
 export default function RootLayout({

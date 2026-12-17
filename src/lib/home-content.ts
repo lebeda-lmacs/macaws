@@ -4,7 +4,8 @@ export const solutions = [
     "id": 1,
     "title": "Network Security",
     "description": "Protects internal networks from unauthorized access, malware, and data breaches.",
-    "image": "/placeholders/solutions/network-security.svg",
+    "image": "/assets/images/services/network-security.png",
+    "icon": "/assets/images/icon/network-security.png",
     "details": [
       {
         "heading": null,
@@ -24,7 +25,8 @@ export const solutions = [
     "id": 2,
     "title": "Endpoint Security",
     "description": "Protects devices like laptops, smartphones, and IoT gadgets from malware, ransomware, and unauthorized access.",
-    "image": "/placeholders/solutions/endpoint-security.svg",
+    "image": "/assets/images/services/endpoint-security.png",
+    "icon": "/assets/images/icon/endpoint-security.png",
     "details": [
       {
         "heading": null,
@@ -47,7 +49,8 @@ export const solutions = [
     "id": 3,
     "title": "Cloud Security",
     "description": "Safeguards cloud-based infrastructure, platforms, apps.",
-    "image": "/placeholders/solutions/cloud-security.svg",
+    "image": "/assets/images/services/server-security.png",
+    "icon": "/assets/images/icon/cloud-security.png",
     "details": [
       {
         "heading": null,
@@ -68,7 +71,8 @@ export const solutions = [
     "id": 4,
     "title": "Identity and Access Management",
     "description": "Manages user identities and regulates access to systems through authentication methods.",
-    "image": "/placeholders/solutions/identity-and-access-management.svg",
+    "image": "/assets/images/services/identity-and-access-management.png",
+    "icon": "/assets/images/icon/identity-and-access-management.png",
     "details": [
       {
         "heading": null,
@@ -89,7 +93,8 @@ export const solutions = [
     "id": 5,
     "title": "Mobile Device Management",
     "description": "Mobile Device Management (MDM) solutions are crucial for managing and securing mobile devices in enterprises.",
-    "image": "/placeholders/solutions/mobile-device-management.svg",
+    "image": "/assets/images/services/mobile-device-management.png",
+    "icon": "/assets/images/icon/mobile-device-management.png",
     "details": [
       {
         "heading": null,
@@ -107,7 +112,8 @@ export const solutions = [
     "id": 6,
     "title": "DC-DR",
     "description": "Data Center and Data Recovery solutions are essential for IT infrastructure continuity.",
-    "image": "/placeholders/solutions/dc-dr.svg",
+    "image": "/assets/images/services/ngfw.png",
+    "icon": "/assets/images/icon/dc-dr.png",
     "details": [
       {
         "heading": "Data Center",
@@ -133,7 +139,8 @@ export const solutions = [
     "id": 7,
     "title": "Internet of Things (IoT)",
     "description": "Protects IoT devices and their networks from cyber threats by using authentication, encryption, and regular firmware updates to mitigate risks.",
-    "image": "/placeholders/solutions/internet-of-things-iot.svg",
+    "image": "/assets/images/services/iot.png",
+    "icon": "/assets/images/icon/iot.png",
     "details": [
       {
         "heading": null,
@@ -151,7 +158,8 @@ export const solutions = [
     "id": 8,
     "title": "Vulnerability Assessment",
     "description": "Identifies and tests weaknesses through simulated attacks to patch and mitigate risks.",
-    "image": "/placeholders/solutions/vulnerability-assessment.svg",
+    "image": "/assets/images/services/vulnerability-assessment.png",
+    "icon": "/assets/images/icon/vulnerability-assessment.png",
     "details": [
       {
         "heading": null,
@@ -174,7 +182,8 @@ export const solutions = [
     "id": 9,
     "title": "Brower & Web Security",
     "description": "Protects against evolving cyber threats, ensuring that malicious content and attacks do not compromise your organization's sensitive data and systems.",
-    "image": "/placeholders/solutions/brower-web-security.svg",
+    "image": "/assets/images/services/web-security.png",
+    "icon": "/assets/images/icon/browser-security.png",
     "details": [
       {
         "heading": null,
@@ -197,7 +206,8 @@ export const solutions = [
     "id": 10,
     "title": "SASE",
     "description": "Unifies security and networking, ensuring secure, efficient access to apps and data from any location.",
-    "image": "/placeholders/solutions/sase.svg",
+    "image": "/assets/images/services/mobile-security.png",
+    "icon": "/assets/images/icon/sase.png",
     "details": [
       {
         "heading": null,
@@ -217,7 +227,8 @@ export const solutions = [
     "id": 11,
     "title": "SIEM/SOAR/UEBA",
     "description": "Enhances threat detection, automate responses, and analyze user behavior, ensuring comprehensive security and swift incident management.",
-    "image": "/placeholders/solutions/siem-soar-ueba.svg",
+    "image": "/assets/images/services/dataloss-prevention.png",
+    "icon": "/assets/images/icon/siem.png",
     "details": [
       {
         "heading": null,
@@ -235,7 +246,8 @@ export const solutions = [
     "id": 12,
     "title": "AI/ML Security",
     "description": "Enables proactive threat detection and automated defenses, making IT infrastructures smarter and more resilient against evolving and evasive threats.",
-    "image": "/placeholders/solutions/ai-ml-security.svg",
+    "image": "/assets/images/services/robotic-process-automation.png",
+    "icon": "/assets/images/icon/ai.png",
     "details": [
       {
         "heading": null,
@@ -253,7 +265,8 @@ export const solutions = [
     "id": 13,
     "title": "Email Security",
     "description": "Unifies security and networking, ensuring secure, efficient access to apps and data from any location.",
-    "image": "/placeholders/solutions/email-security.svg",
+    "image": "/assets/images/services/mobile-security.png",
+    "icon": "/assets/images/icon/email-security.png",
     "details": [
       {
         "heading": null,
@@ -271,7 +284,8 @@ export const solutions = [
     "id": 14,
     "title": "ZTNA/ZTSA",
     "description": "Enhances threat detection, automate responses, and analyze user behavior, ensuring comprehensive security and swift incident management.",
-    "image": "/placeholders/solutions/ztna-ztsa.svg",
+    "image": "/assets/images/services/dataloss-prevention.png",
+    "icon": "/assets/images/icon/ztna-ztsa.png",
     "details": [
       {
         "heading": null,
@@ -288,7 +302,8 @@ export const solutions = [
     "id": 15,
     "title": "DLP",
     "description": "Enables proactive threat detection and automated defenses, making IT infrastructures smarter and more resilient against evolving and evasive threats.",
-    "image": "/placeholders/solutions/dlp.svg",
+    "image": "/assets/images/services/robotic-process-automation.png",
+    "icon": "/assets/images/icon/dlp.png",
     "details": [
       {
         "heading": null,

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
+import { validateContactForm } from "@/lib/contact-validation";
 import styles from "./contact.module.css";
 
 type Feedback = "error" | "ready" | null;
@@ -10,19 +11,7 @@ export function ContactForm() {
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    const form = event.currentTarget;
-
-    for (const name of ["name", "subject", "message"]) {
-      const field = form.elements.namedItem(name) as HTMLInputElement | HTMLTextAreaElement;
-      field.setCustomValidity(field.value.trim() ? "" : "Please complete this field.");
-    }
-
-    const phone = form.elements.namedItem("phone") as HTMLInputElement;
-    const digits = phone.value.replace(/\D/g, "");
-    const validPhone = /^[+\d\s().-]+$/.test(phone.value) && digits.length >= 7 && digits.length <= 15;
-    phone.setCustomValidity(validPhone ? "" : "Please enter a valid phone number with 7 to 15 digits.");
-
-    if (!form.reportValidity()) {
+    if (!validateContactForm(event.currentTarget)) {
       setFeedback("error");
       return;
     }

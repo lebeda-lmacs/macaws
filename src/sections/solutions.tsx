@@ -1,33 +1,16 @@
 "use client";
 
 import { useRef, useState } from "react";
+import Image from "next/image";
 import { solutions } from "@/lib/home-content";
-import { Icon, type IconName } from "@/components/icon";
+import { Icon } from "@/components/icon";
 import { Reveal } from "@/components/reveal";
-
-const solutionIcons: Record<number, IconName> = {
-  1: "shield",
-  2: "monitor",
-  3: "cloud",
-  4: "key",
-  5: "smartphone",
-  6: "server",
-  7: "wifi",
-  8: "search",
-  9: "globe",
-  10: "share",
-  11: "activity",
-  12: "cpu",
-  13: "mail",
-  14: "lock",
-  15: "file",
-};
 
 function SolutionCard({ solution }: { solution: (typeof solutions)[number] }) {
   const [expanded, setExpanded] = useState(false);
   return <article className={`solution-card ${expanded ? "is-expanded" : ""}`} style={{ backgroundImage: expanded ? "none" : `url(${solution.image})` }} aria-label={solution.title}>
     <div className="solution-front" hidden={expanded}>
-      <div className="solution-icon"><Icon name={solutionIcons[solution.id]} className="solution-card-icon" /></div>
+      <div className="solution-icon"><Image src={solution.icon} alt="" className="solution-card-icon" width={60} height={60} /></div>
       <div className="solution-summary"><h3>{solution.title}</h3><p>{solution.description}</p></div>
     </div>
     <div className="solution-details" id={`solution-${solution.id}-details`} hidden={!expanded}>

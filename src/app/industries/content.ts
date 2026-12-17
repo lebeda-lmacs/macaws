@@ -8,97 +8,97 @@ export const industriesContent = {
   "cards": [
     {
       "name": "BFSI",
-      "icon": "/images/industries/icons/bfsi.png",
+      "icon": "/assets/images/icon/bfsi.png",
       "delay": 100,
       "compact": false
     },
     {
       "name": "Manufacturing",
-      "icon": "/images/industries/icons/manufacturing.png",
+      "icon": "/assets/images/icon/manufacturing.png",
       "delay": 200,
       "compact": false
     },
     {
       "name": "Healthcare",
-      "icon": "/images/industries/icons/healthcare.png",
+      "icon": "/assets/images/icon/healthcare.png",
       "delay": 300,
       "compact": false
     },
     {
       "name": "Pharmaceutical & Life Science",
-      "icon": "/images/industries/icons/pharmaceutical.png",
+      "icon": "/assets/images/icon/pharmaceutical.png",
       "delay": 400,
       "compact": true
     },
     {
       "name": "Education",
-      "icon": "/images/industries/icons/education.png",
+      "icon": "/assets/images/icon/education.png",
       "delay": 200,
       "compact": false
     },
     {
       "name": "Government",
-      "icon": "/images/industries/icons/government.png",
+      "icon": "/assets/images/icon/government.png",
       "delay": 300,
       "compact": false
     },
     {
       "name": "Media & Entertainment",
-      "icon": "/images/industries/icons/media.png",
+      "icon": "/assets/images/icon/media.png",
       "delay": 200,
       "compact": true
     },
     {
       "name": "Utility & Energy",
-      "icon": "/images/industries/icons/energy.png",
+      "icon": "/assets/images/icon/energy.png",
       "delay": 200,
       "compact": false
     },
     {
       "name": "Telecom",
-      "icon": "/images/industries/icons/telecom.png",
+      "icon": "/assets/images/icon/telecom.png",
       "delay": 100,
       "compact": false
     },
     {
       "name": "Mining",
-      "icon": "/images/industries/icons/mining.png",
+      "icon": "/assets/images/icon/mining.png",
       "delay": 100,
       "compact": false
     },
     {
       "name": "IT",
-      "icon": "/images/industries/icons/it.png",
+      "icon": "/assets/images/icon/it.png",
       "delay": 200,
       "compact": false
     },
     {
       "name": "Science & Research",
-      "icon": "/images/industries/icons/science.png",
+      "icon": "/assets/images/icon/science.png",
       "delay": 100,
       "compact": false
     },
     {
       "name": "Automobile",
-      "icon": "/images/industries/icons/automobile.png",
+      "icon": "/assets/images/icon/automobile.png",
       "delay": 400,
       "compact": false
     },
     {
       "name": "Hospitality",
-      "icon": "/images/industries/icons/hospitality.png",
+      "icon": "/assets/images/icon/hospitality.png",
       "delay": 100,
       "compact": false
     },
     {
       "name": "ITES",
-      "icon": "/images/industries/icons/ites.png",
+      "icon": "/assets/images/icon/ites.png",
       "delay": 200,
       "compact": false
     },
     {
       "name": "BPM",
-      "icon": "/images/industries/icons/bpm.png",
+      "icon": "/assets/images/icon/bpm.png",
       "delay": 200,
       "compact": false
     }
