@@ -35,6 +35,8 @@ export const assets = {
   mobileLogo: "/assets/images/resources/logo-2.png",
   heroSlides: [null, "/videos/slider1.jpg", "/videos/slider2.jpg"],
   heroVideo: "/videos/Macaw1.mp4",
+  heroMobileVideo: "/videos/macaw-hero-mobile.mp4",
+  heroPoster: "/videos/macaw-hero-poster.webp",
   video: "/assets/videos/corporate-video.mp4",
   videoPoster: "/assets/images/resources/corporate-video.jpg",
   featureBanner: "/assets/images/resources/why-choose-us.jpg",

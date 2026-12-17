@@ -8,7 +8,8 @@ import { Reveal } from "@/components/reveal";
 
 function SolutionCard({ solution }: { solution: (typeof solutions)[number] }) {
   const [expanded, setExpanded] = useState(false);
-  return <article className={`solution-card ${expanded ? "is-expanded" : ""}`} style={{ backgroundImage: expanded ? "none" : `url(${solution.image})` }} aria-label={solution.title}>
+  return <article className={`solution-card ${expanded ? "is-expanded" : ""}`} aria-label={solution.title}>
+    {!expanded && <Image className="solution-background" src={solution.image} alt="" fill unoptimized />}
     <div className="solution-front" hidden={expanded}>
       <div className="solution-icon"><Image src={solution.icon} alt="" className="solution-card-icon" width={60} height={60} /></div>
       <div className="solution-summary"><h3>{solution.title}</h3><p>{solution.description}</p></div>
