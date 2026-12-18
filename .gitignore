@@ -28,3 +28,6 @@ Desktop.ini
 
 docs
 #updated gitignore
+
+# Private internal audit
+docs/full-site-read-only-audit.md
