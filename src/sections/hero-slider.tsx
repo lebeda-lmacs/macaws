@@ -101,7 +101,7 @@ export function HeroSlider() {
       <div className="site-container hero-content">
         <h1>{slide.title.map((line, lineIndex) => <span key={line}>{lineIndex > 0 && <> <br /></>}{line}</span>)}</h1>
         <p>{slide.text.map((line, lineIndex) => <span key={line}>{lineIndex > 0 && <> <br /></>}{line}</span>)}</p>
-        <div className="hero-cta"><a className="button" href="/downloads/corporate-profile.pdf" target="_blank" rel="noopener noreferrer">Downlaod Profile</a></div>
+        <div className="hero-cta"><a className="button" href="/downloads/corporate-profile.pdf" target="_blank" rel="noopener noreferrer">Download Profile</a></div>
       </div>
     </div>)}
     <div className="hero-navigation site-container"><button type="button" aria-label="Previous slide" onClick={() => move(-1)}><Icon name="left" /></button><button type="button" aria-label="Next slide" onClick={() => move(1)}><Icon name="right" /></button><button type="button" className="hero-motion-control" aria-label={motionPaused ? "Resume hero motion" : "Pause hero motion"} aria-describedby="hero-motion-help" onClick={toggleMotion}>{motionPaused ? <FiPlay aria-hidden="true" /> : <FiPause aria-hidden="true" />}</button></div>

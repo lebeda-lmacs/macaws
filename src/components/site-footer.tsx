@@ -21,7 +21,7 @@ export function SiteFooter() {
     </div>
     <div className="site-container"><div className="footer-bottom">
       <p>Developed and Managed By <a href="https://www.lebeda.co/" target="_blank" rel="noopener noreferrer">LMACS</a></p>
-      <div className="footer-legal"><Link href="/privacy-policy">Privacy Policy</Link><span aria-hidden="true">/</span><Link href="/terms-of-service">Terms of Service</Link></div>
+      <div className="footer-legal"><Link href="/">Privacy Policy</Link><span aria-hidden="true">/</span><Link href="/">Terms of Service</Link></div>
     </div></div>
   </footer>;
 }

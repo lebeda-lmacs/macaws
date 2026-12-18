@@ -29,5 +29,6 @@ export function Statistics() {
     observer.observe(root.current);
     return () => { observer.disconnect(); cancelAnimationFrame(frame); };
   }, []);
-  return <div className="site-container statistics"><ul ref={root}>{statistics.map((stat) => <li key={stat.label}><div className="stat-value" aria-label={`${stat.value}${stat.suffix}`}><span aria-hidden="true">{Math.round(stat.value * progress)}{stat.suffix}</span></div><p>{stat.label}</p></li>)}</ul></div>;
+  // Expose each final value once; the animated visual copy stays out of the accessibility tree.
+  return <div className="site-container statistics"><ul ref={root}>{statistics.map((stat) => <li key={stat.label}><div className="stat-value"><span className="sr-only">{stat.value}{stat.suffix}</span><span aria-hidden="true">{Math.round(stat.value * progress)}{stat.suffix}</span></div><p>{stat.label}</p></li>)}</ul></div>;
 }

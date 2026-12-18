@@ -180,7 +180,7 @@ export const solutions = [
   },
   {
     "id": 9,
-    "title": "Brower & Web Security",
+    "title": "Browser & Web Security",
     "description": "Protects against evolving cyber threats, ensuring that malicious content and attacks do not compromise your organization's sensitive data and systems.",
     "image": "/assets/images/services/web-security.png",
     "icon": "/assets/images/icon/browser-security.png",

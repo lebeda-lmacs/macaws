@@ -3,7 +3,7 @@ import type { CSSProperties, ReactNode } from "react";
 import { pageAsset } from "@/lib/remaining/assets";
 import styles from "./pages.module.css";
 
-export const templateDescription = "Professional Smartphone Laptop Repair Services in Germany Since 2000";
+export const templateDescription = "Explore Macaws Infotech's technology solutions and IT service offerings.";
 export const careerDescription = "Innovate and Inspire at Macaws Infotech! Join our team to connect with the finest tech-professionals and work on groundbreaking projects that challenge you.";
 
 export function PageShell({ title, description = templateDescription, banner = "page-header-bg.jpg", parent, children }: {

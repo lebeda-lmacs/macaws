@@ -15,7 +15,7 @@ export default function ServicesPage() {
         <span className="section-tagline">Services we offered</span>
         <h2>A Legacy of Innovation Leading the Way in Technology Excellence</h2>
       </div><ul className={styles.serviceList}>
-        {["Cybersecurity Facility Management", "24x7 On Call Services", "Rservices, phpoutine Assessment and Monitoring", "Reducing Attack Surface"].map((service) => <li key={service}><FaCaretRight aria-hidden="true" /><span>{service}</span></li>)}
+        {["Cybersecurity Facility Management", "24x7 On Call Services", "Services, Routine Assessment and Monitoring", "Reducing Attack Surface"].map((service) => <li key={service}><FaCaretRight aria-hidden="true" /><span>{service}</span></li>)}
       </ul></Reveal>
       <div className={styles.rightImage}><ImageGallery single items={[{
         thumbnail: pageAsset("assets/images/resources/welcome-one-img-1.png", "Services offered by Macaws Infotech"),
