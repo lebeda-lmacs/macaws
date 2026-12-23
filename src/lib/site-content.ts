@@ -2,8 +2,8 @@ export const navigation = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
   { label: "Industries", href: "/industries" },
-  { label: "Technology Solutions", href: "/solutions" },
-  { label: "Services", href: "/services" },
+  { label: "Technology Solutions", href: "/solutions", disabled: true },
+  { label: "Services", href: "/services", disabled: true },
   {
     label: "Resources",
     children: [
@@ -12,7 +12,7 @@ export const navigation = [
       { label: "Technology Partners", href: "/technology-partners" },
     ],
   },
-  { label: "Career", href: "/career" },
+  { label: "Career", href: "/career", disabled: true },
   { label: "Contact", href: "/contact" },
 ] as const;
 
